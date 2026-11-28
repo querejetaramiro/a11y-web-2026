@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valles Calchaquíes – Turismo en el norte argentino</title>
+<meta name="description" content="Circuitos, horarios, tarifas y formulario de consulta para viajar a los Valles Calchaquíes, Salta.">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+<header class="cab"><div class="in">
+  <a class="logo" href="turismo.html"><img src="img/quebrada.svg" alt=""><span>Valles Calchaquíes</span></a>
+  <nav aria-label="Principal">
+    <ul>
+      <li><a href="turismo.html" aria-current="page">Inicio</a></li>
+      <li>
+        <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-destinos">Destinos</button>
+        <ul id="sub-destinos"><li><a href="#cachi">Cachi</a></li><li><a href="#cafayate">Cafayate</a></li><li><a href="#molinos">Molinos</a></li></ul>
+      </li>
+      <li><a href="#consulta">Contacto</a></li>
+      <li><a href="biblioteca.html">Otra página de ejemplo</a></li>
+    </ul>
+  </nav>
+</div></header>
+
+<main id="contenido" tabindex="-1">
+  <h1>Descubrí el norte argentino</h1>
+  <p>Ruta 40, bodegas, cerros de colores y pueblos con historia. Consultá el <a href="#mapa">mapa de circuitos</a>.</p>
+
+  <section aria-labelledby="h-galeria">
+    <h2 id="h-galeria">Galería de paisajes</h2>
+    <div class="carrusel" data-carrusel role="region" aria-roledescription="carrusel" aria-label="Paisajes de los Valles Calchaquíes">
+      <div class="slides" aria-live="polite">
+        <figure class="slide"><img src="img/quebrada.svg" alt="Cerros de tonos rojizos y anaranjados al atardecer, con sus laderas en sombra"><figcaption>Quebrada de las Conchas al atardecer</figcaption></figure>
+        <figure class="slide" hidden><img src="img/salinas.svg" alt="Llanura blanca de sal con montañas grises al fondo y un sol amarillo en el cielo celeste"><figcaption>Salinas Grandes</figcaption></figure>
+        <figure class="slide" hidden><img src="img/vinedos.svg" alt="Hileras de vides diagonales con cerros dorados detrás"><figcaption>Viñedos de Cafayate</figcaption></figure>
+      </div>
+      <div class="ctrl">
+        <button type="button" class="btn sec" data-prev>Anterior</button>
+        <button type="button" class="btn sec" data-next>Siguiente</button>
+        <button type="button" class="btn sec" data-play aria-pressed="false">Iniciar rotación automática</button>
+        <span class="cuenta"></span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-video" class="video-wrap">
+    <h2 id="h-video">Video: conocé la región</h2>
+    <video controls preload="metadata" width="640" height="360" aria-describedby="trans">
+      <source src="media/demo.mp4" type="video/mp4">
+      <track kind="captions" src="media/demo-es.vtt" srclang="es" label="Español" default>
+      <p>Su navegador no reproduce video. <a href="media/demo.mp4">Descargar el video</a>.</p>
+    </video>
+    <details class="transcripcion" id="trans">
+      <summary>Transcripción del video</summary>
+      <p>[Música suave de fondo] Bienvenidos a esta presentación de muestra. Este video incluye subtítulos y transcripción.</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="h-tabla" id="cachi">
+    <h2 id="h-tabla">Horarios y tarifas</h2>
+    <div class="tabla-wrap" role="region" aria-labelledby="cap" tabindex="0">
+      <table>
+        <caption id="cap">Circuitos guiados: horario de salida, duración y precio por persona</caption>
+        <thead><tr><th scope="col">Circuito</th><th scope="col">Salida</th><th scope="col">Duración</th><th scope="col">Precio</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Quebrada de las Conchas</th><td>8:00 hs</td><td>6 horas</td><td>$25.000</td></tr>
+          <tr><th scope="row">Ruta del vino</th><td>10:30 hs</td><td>4 horas</td><td>$32.000</td></tr>
+          <tr><th scope="row">Salinas Grandes</th><td>7:00 hs</td><td>9 horas</td><td>$41.000</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-form" id="consulta">
+    <h2 id="h-form">Consultá tu viaje</h2>
+    <p>Los campos marcados con asterisco (*) son obligatorios.</p>
+    <form data-validar novalidate>
+      <div class="resumen-errores" role="alert" tabindex="-1" hidden></div>
+      <div class="exito" role="status" tabindex="-1" hidden><strong>¡Gracias!</strong> Recibimos su consulta y le responderemos en 48 horas hábiles.</div>
+      <div class="campo"><label for="nombre">Nombre y apellido *</label>
+        <input type="text" id="nombre" name="nombre" autocomplete="name" required aria-required="true" data-nombre="Nombre y apellido"></div>
+      <div class="campo"><label for="email">Correo electrónico *</label>
+        <span class="ayuda" id="email-ayuda">Ejemplo: nombre@correo.com</span>
+        <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="email-ayuda" data-nombre="Correo electrónico"></div>
+      <div class="campo"><label for="destino">Destino de interés *</label>
+        <select id="destino" name="destino" required aria-required="true" data-nombre="Destino de interés">
+          <option value="">Seleccione una opción</option><option>Cachi</option><option>Cafayate</option><option>Molinos</option></select></div>
+      <div class="campo"><label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5"></textarea></div>
+      <button type="submit" class="btn">Enviar consulta</button>
+    </form>
+  </section>
+  <section id="mapa" aria-labelledby="h-mapa"><h2 id="h-mapa">Mapa de circuitos</h2><p>Los circuitos parten de Salta capital y recorren la Ruta Nacional 40 hacia Cachi, Molinos y Cafayate.</p></section>
+</main>
+<footer><p>Sitio de práctica – Trabajo final de Accesibilidad Web.</p></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
