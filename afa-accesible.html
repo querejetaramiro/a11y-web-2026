@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-AR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Maqueta académica accesible inspirada en un portal deportivo argentino.">
+<title>Actualidad del fútbol argentino</title><link rel="stylesheet" href="css/styles.css"><script src="js/main.js" defer></script></head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+<header><div class="header-inner"><div class="brand"><a href="index.html">Fútbol Argentino · Demo</a><span>Maqueta académica accesible</span></div>
+    <nav aria-label="Navegación principal"><ul>
+      <li><a href="#noticias">Noticias</a></li><li><a href="#videos">Videos</a></li>
+      <li><a href="#agenda">Agenda</a></li><li><a href="#contacto">Contacto</a></li>
+    </ul></nav></div></header>
+<main id="contenido">
+<p class="tag">Proyecto de accesibilidad web · WCAG 2.2 AA como objetivo</p>
+<h1>Actualidad del fútbol argentino</h1><p class="lead">Versión académica accesible inspirada en la estructura de noticias, canales audiovisuales y contenidos institucionales del sitio de la Asociación del Fútbol Argentino.</p>
+<section id="noticias" aria-labelledby="news-title"><h2 id="news-title">Actualidad deportiva</h2><div class="grid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=80" alt="Estadio de fútbol iluminado durante un encuentro nocturno" width="640" height="360">
+        <div class="card-content"><span class="tag">Fútbol</span><h3>La pasión del fútbol argentino</h3><p>Información deportiva presentada con jerarquía de títulos y texto alternativo.</p></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=80" alt="Grupo de ciclistas compitiendo en una carrera de ruta" width="640" height="360">
+        <div class="card-content"><span class="tag">Ciclismo</span><h3>Deporte en movimiento</h3><p>Las imágenes informativas describen su contenido sin repetir el pie.</p></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=80" alt="Pelota de básquet sobre una cancha" width="640" height="360">
+        <div class="card-content"><span class="tag">Básquet</span><h3>Competencias y comunidad</h3><p>Tarjetas que se pueden recorrer con teclado en el orden del documento.</p></div>
+      </article></div></section>
+<section id="videos" aria-labelledby="video-title"><h2 id="video-title">Canales y contenidos audiovisuales</h2>
+<p>Video de muestra. El título del marco identifica el contenido y debajo se ofrece una alternativa textual orientativa.</p>
+<div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ" title="Video de muestra: resumen audiovisual" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<details><summary>Leer descripción del video</summary><p>Video de demostración utilizado para comprobar la navegación y la identificación accesible de contenido audiovisual. Para la entrega final, reemplazar por un video relacionado con el sitio original y agregar subtítulos sincronizados y transcripción completa.</p></details></section>
+<section id="agenda" aria-labelledby="agenda-title"><h2 id="agenda-title">Agenda de competencias</h2><div class="table-wrap"><table><caption>Datos ilustrativos de la agenda deportiva</caption><thead><tr><th scope="col">Competencia</th><th scope="col">Instancia</th><th scope="col">Estado</th></tr></thead><tbody><tr><th scope='row'>Primera División</th><td>Fecha de ejemplo</td><td>Programada</td></tr><tr><th scope='row'>Fútbol femenino</th><td>Fecha de ejemplo</td><td>En preparación</td></tr><tr><th scope='row'>Fútbol playa</th><td>Fecha de ejemplo</td><td>Finalizada</td></tr></tbody></table></div></section>
+<section id="busqueda" aria-labelledby="search-title"><h2 id="search-title">Buscar contenidos</h2>
+<form data-search-form role="search"><label for="site-search">Término de búsqueda</label><input id="site-search" name="q" type="search" autocomplete="off" aria-describedby="search-help"><p class="help" id="search-help">Escribí un equipo, una disciplina o una noticia.</p><button type="submit">Buscar</button><p class="status" role="status" aria-live="polite"></p></form></section>
+<section aria-labelledby="carousel-title"><h2 id="carousel-title">Destacados</h2><div class="carousel" data-carousel>
+<button type="button" data-prev aria-label="Ver destacado anterior">Anterior</button>
+<div><div class="slide" data-slide><h3>Deporte e inclusión</h3><p>El acceso al deporte debe contemplar distintas necesidades de participación.</p></div>
+<div class="slide" data-slide hidden><h3>Formación deportiva</h3><p>La capacitación fortalece clubes, federaciones y comunidades.</p></div>
+<div class="slide" data-slide hidden><h3>Federalismo</h3><p>Las actividades deportivas conectan instituciones de todo el país.</p></div>
+<p class="help" data-slide-status aria-live="polite"></p></div>
+<button type="button" data-next aria-label="Ver destacado siguiente">Siguiente</button></div></section>
+<section id="contacto" aria-labelledby="contact-title"><h2 id="contact-title">Contacto institucional</h2>
+<form data-contact-form><p>Los campos marcados como obligatorios deben completarse.</p>
+<label for="nombre">Nombre <span aria-hidden="true">(obligatorio)</span></label><input id="nombre" name="nombre" autocomplete="name" required>
+<label for="email">Correo electrónico <span aria-hidden="true">(obligatorio)</span></label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-help"><p class="help" id="email-help">Ejemplo: nombre@dominio.com</p>
+<label for="mensaje">Mensaje <span aria-hidden="true">(obligatorio)</span></label><textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+<button type="submit">Enviar consulta</button><p class="status" role="status" aria-live="polite"></p></form></section>
+</main><footer><p>Trabajo práctico de accesibilidad. Contenido e imágenes de demostración; no representa un sitio oficial ni envía formularios.</p></footer>
+</body></html>

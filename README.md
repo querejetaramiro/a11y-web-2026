@@ -4,8 +4,8 @@ Repositorio para subir paginas accesibilizadas, para entregar el trabajo final d
 
 ## Páginas publicadas
 
-- [Biblioteca Popular Sarmiento](https://querejetaramiro.github.io/a11y-web-2026/biblioteca.html)
-- [Valles Calchaquíes (turismo)](https://querejetaramiro.github.io/a11y-web-2026/turismo.html)
+- [Portal inspirado en AFA](https://querejetaramiro.github.io/a11y-web-2026/afa-accesible.html)
+- [Portal inspirado en CAD](https://querejetaramiro.github.io/a11y-web-2026/cad-accesible.html)
 
 Índice del sitio: <https://querejetaramiro.github.io/a11y-web-2026/>
 
