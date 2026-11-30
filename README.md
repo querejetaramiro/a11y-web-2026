@@ -11,6 +11,6 @@ Repositorio para subir paginas accesibilizadas, para entregar el trabajo final d
 
 ## Informe
 
-- [Informe del proceso de accesibilización (Word)](docs/Informe-accesibilizacion.docx): proceso, cambios de código y recursos, evaluación automática con axe-core y comprobaciones manuales de ambas maquetas.
+- [Informe del proceso de accesibilización (Word)](docs/Informe-accesibilizacion.docx): proceso, cambios de código y recursos, evaluación axe-core y TAW,  y comprobaciones manuales de ambas maquetas.
 
-El sitio se publica automáticamente con GitHub Pages en cada push a `main` (ver `.github/workflows/pages.yml`).
+Por Ramiro Querejeta.
