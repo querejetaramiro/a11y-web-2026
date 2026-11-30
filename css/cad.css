@@ -1,0 +1,242 @@
+/* Estilos propios de la maqueta CAD. Se cargan después de styles.css.
+   Diseño escrito para el trabajo práctico: toma como referencia la grilla,
+   las tipografías (Oswald y Open Sans) y la paleta de la home de cad.org.ar,
+   sin reutilizar su código ni sus imágenes. Los colores del original que no
+   alcanzaban el contraste mínimo se oscurecieron (ver el informe). */
+.cad{
+  --cad-sky:#9ecdeb;
+  --cad-sky-deep:#87c8ee;
+  --cad-icon:#7fbfe6;
+  --cad-gold:#c9ad7d;
+  --cad-gold-line:#e6dbc4;
+  --cad-navy:#0b2a45;
+  --cad-ink:#444;
+  --cad-title:#222;
+  --cad-link:#1b6797;
+  --cad-green:#2e7d32;
+  --cad-green-title:#3d7a1f;
+  --cad-wrap:1140px;
+  --focus:#0b2a45;
+  font-family:"Open Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:.9375rem;
+  color:var(--cad-ink);
+  background:#fff;
+}
+.cad-defs{position:absolute;width:0;height:0;overflow:hidden}
+.cad h1,.cad h2,.cad h3{font-family:Oswald,"Arial Narrow",sans-serif;line-height:1.2;margin-top:0}
+.cad a{color:var(--cad-link)}
+.cad :focus-visible{outline:3px solid var(--cad-navy);outline-offset:3px;box-shadow:0 0 0 6px #fff}
+.cad main{max-width:none;padding:0}
+.cad img{max-width:100%;height:auto}
+.cad-wrap{max-width:var(--cad-wrap);margin-left:auto;margin-right:auto;padding-left:1rem;padding-right:1rem}
+@media (min-width:1172px){.cad-wrap{padding-left:0;padding-right:0}}
+/* Textura celeste usada en el encabezado, las franjas y el pie */
+.cad-header,.cad-band,.cad-footer{background:
+  repeating-linear-gradient(118deg,rgba(255,255,255,.1) 0 10px,rgba(255,255,255,0) 10px 26px),
+  repeating-linear-gradient(28deg,rgba(255,255,255,.07) 0 8px,rgba(255,255,255,0) 8px 22px),
+  var(--cad-sky)}
+
+/* ---------- Encabezado ---------- */
+.cad-header{color:var(--cad-navy);border-bottom:4px solid var(--cad-gold)}
+.cad-aviso p{margin:0;padding:.35rem 1rem;background:var(--cad-navy);color:#fff;font-size:.8125rem;text-align:center}
+.cad .cad-aviso a{color:#fff}
+.cad .cad-aviso :focus-visible{outline-color:#fff;box-shadow:none}
+
+.cad-topbar{background:var(--cad-gold);color:#1f1a12;font-size:.75rem}
+.cad-topbar__inner{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.25rem;min-height:34px}
+.cad-topbar__links{display:flex;flex-wrap:wrap;gap:0 1rem;list-style:none;margin:0 0 0 auto;padding:0;text-transform:uppercase;font-weight:700}
+.cad .cad-topbar a{color:#1f1a12;text-decoration:none;display:inline-block;padding:.35rem 0}
+.cad .cad-topbar__links a:hover,.cad .cad-topbar__links a[aria-current="page"]{text-decoration:underline;text-underline-offset:.2em}
+.cad-social{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+.cad .cad-social a{display:grid;place-items:center;width:28px;height:28px;padding:0;border-radius:50%}
+.cad .cad-social a:hover{background:rgba(255,255,255,.4)}
+.cad-social svg{width:15px;height:15px}
+.cad-search{position:relative;display:flex;align-items:center;width:15rem;background:rgba(255,255,255,.45);border:1px solid #6b5a3a;border-radius:2px;padding:0;max-width:none}
+.cad-search input{flex:1;min-width:0;padding:.25rem .4rem;border:0;border-radius:0;background:transparent;color:#1f1a12;font-size:.8125rem}
+.cad-search input::placeholder{color:#4a3d27;opacity:1}
+.cad .cad-search button{display:grid;place-items:center;width:28px;height:28px;padding:0;background:transparent;color:#1f1a12}
+.cad-search__status{position:absolute;top:100%;left:0;z-index:20;width:18rem;margin:.35rem 0 0;padding:.4rem .6rem;background:#fff;color:var(--cad-navy);font-size:.8125rem;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.cad-search__status:empty{display:none}
+
+.cad-masthead{display:flex;flex-direction:column;align-items:center;gap:.6rem;padding:1.2rem 1rem .3rem}
+.cad-logo{display:block;line-height:0;border-radius:4px}
+.cad-logo__emblem{width:96px;height:116px}
+
+.cad-nav__list{display:flex;flex-wrap:wrap;justify-content:center;gap:0 2rem;list-style:none;margin:0;padding:0}
+.cad-nav__list > li{position:relative}
+.cad .cad-nav__list > li > a,.cad .cad-nav__list > li > button{display:inline-flex;align-items:center;gap:.35rem;padding:.45rem 0 .5rem;background:none;border:0;border-bottom:3px solid transparent;border-radius:0;color:#000;font:600 1.0625rem/1.2 Oswald,sans-serif;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.cad .cad-nav__list > li > button::after{content:"";width:.38em;height:.38em;margin-left:.1em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-30%)}
+.cad .cad-nav__list > li > button[aria-expanded="true"]::after{transform:rotate(-135deg)}
+.cad .cad-nav__list > li > a:hover,.cad .cad-nav__list > li > button:hover,.cad .cad-nav__list > li > a[aria-current="page"],.cad .cad-nav__list > li > button[aria-expanded="true"]{border-bottom-color:var(--cad-navy)}
+.cad-sub{display:block;position:absolute;top:100%;left:-1rem;z-index:40;min-width:16rem;margin:0;padding:.35rem 0;list-style:none;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);border-top:3px solid var(--cad-gold)}
+.cad-sub[hidden]{display:none}
+.cad .cad-sub a{display:block;padding:.55rem 1rem;color:var(--cad-title);font:400 .9375rem/1.3 Oswald,sans-serif;text-transform:uppercase;text-decoration:none}
+.cad .cad-sub a:hover{background:#eef6fc;text-decoration:underline}
+.cad .cad-sub :focus-visible{outline-offset:-3px;box-shadow:none}
+.cad-nav__list > li:nth-last-child(-n+2) .cad-sub{left:auto;right:-1rem}
+
+.cad-menu-btn{display:none}
+@media (max-width:1000px){
+  .cad-masthead{flex-direction:row;flex-wrap:wrap;justify-content:space-between}
+  .cad-logo__emblem{width:64px;height:78px}
+  .cad .cad-menu-btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem .9rem;background:var(--cad-navy);color:#fff;border-radius:2px;font:600 1rem Oswald,sans-serif;text-transform:uppercase}
+  .cad-menu-btn__icon,.cad-menu-btn__icon::before,.cad-menu-btn__icon::after{display:block;width:18px;height:2px;background:currentColor;position:relative}
+  .cad-menu-btn__icon::before,.cad-menu-btn__icon::after{content:"";position:absolute;left:0}
+  .cad-menu-btn__icon::before{top:-6px}.cad-menu-btn__icon::after{top:6px}
+  .cad-nav{flex-basis:100%}
+  .js .cad-nav{display:none}
+  .js .cad-nav.is-open{display:block}
+  .cad-nav__list{flex-direction:column;gap:0;background:#fff;padding:.25rem 1rem;margin-bottom:.75rem}
+  .cad .cad-nav__list > li > a,.cad .cad-nav__list > li > button{display:flex;width:100%;justify-content:space-between;padding:.7rem 0;border-bottom:1px solid #d6e6f1}
+  .cad-sub{position:static;box-shadow:none;border-top:0;padding:0 0 .4rem .75rem;min-width:0}
+  .cad-search{width:100%;order:3}
+  .cad-topbar__inner{padding-top:.3rem;padding-bottom:.3rem}
+  .cad-topbar__links{margin-left:0}
+}
+
+/* ---------- Carril de destacadas (flechas a los costados, como el original) ---------- */
+.cad-featured{position:relative;margin-top:1.25rem}
+.cad .cad-rail-controls button{position:absolute;top:calc(50% - 22px);z-index:5;display:grid;place-items:center;width:44px;height:44px;padding:0;border:2px solid #fff;border-radius:2px;background:rgba(0,0,0,.75);color:#fff;font-size:1.6rem;line-height:1}
+.cad .cad-rail-controls .cad-rail-prev{left:4px}
+.cad .cad-rail-controls .cad-rail-next{right:4px}
+@media (min-width:1240px){.cad .cad-rail-controls .cad-rail-prev{left:-52px}.cad .cad-rail-controls .cad-rail-next{right:-52px}.cad .cad-rail-controls button{background:var(--cad-navy)}}
+.cad .cad-rail-controls button:hover{background:#000}
+.cad .cad-rail-controls button[aria-disabled="true"]{opacity:.4;cursor:default}
+.cad .cad-rail-controls :focus-visible{outline-color:var(--cad-navy);box-shadow:0 0 0 6px #fff}
+.cad-featured__track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;list-style:none;margin:0;padding:4px 4px 12px;scrollbar-width:thin}
+.cad-featured__track > li{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start}
+.cad-tile{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:350px;height:100%;overflow:hidden;background:var(--cad-navy);text-decoration:none}
+.cad-tile img{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;transition:transform .3s}
+.cad-tile:hover img{transform:scale(1.04)}
+.cad-tile__title{position:relative;padding:4rem 1rem 1rem;background:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,.75) 60%,rgba(0,0,0,0));color:#fff;font:600 1.5rem/1.15 Oswald,sans-serif;text-transform:uppercase}
+.cad .cad-tile:hover .cad-tile__title{text-decoration:underline}
+.cad .cad-tile:focus-visible{outline-offset:-3px;box-shadow:inset 0 0 0 6px #fff}
+@media (max-width:900px){.cad-featured__track > li{flex-basis:calc((100% - 20px)/2)}.cad-tile{min-height:300px}}
+@media (max-width:560px){.cad-featured__track > li{flex-basis:85%}.cad-tile__title{font-size:1.2rem}}
+
+/* ---------- Ejes ---------- */
+.cad-pillars{padding-top:2.25rem;padding-bottom:1rem}
+.cad-pillars__list{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;list-style:none;margin:0;padding:0;text-align:center}
+.cad-pillars__list svg{width:76px;height:76px;color:var(--cad-icon);margin-bottom:1.2rem}
+.cad-pillars__list h3{margin:0 auto .7rem;max-width:8em;color:#000;font-size:2rem;font-weight:400;text-transform:uppercase}
+.cad-pillars__list p{margin:0;color:#555;font-size:.875rem}
+@media (max-width:900px){.cad-pillars__list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.cad-pillars__list{grid-template-columns:1fr}}
+
+/* ---------- Separadores dorados entre secciones ---------- */
+.cad-sep::before,.cad-news::before{content:"";display:block;width:75%;margin:0 auto 2.2rem;border-top:2px solid var(--cad-gold-line)}
+
+/* ---------- Franjas celestes ---------- */
+.cad-band{margin:1.75rem 0;padding:2rem 1rem;border-top:3px solid var(--cad-gold);border-bottom:3px solid var(--cad-gold)}
+.cad-band__inner{max-width:1250px;margin:0 auto;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2.5rem;text-align:center}
+.cad-band p{margin:0;color:var(--cad-navy);font:600 1.375rem/1.35 Oswald,sans-serif;text-transform:uppercase}
+.cad-band__emblem{width:90px;height:110px}
+.cad-band h2{margin:0 0 .6rem;color:var(--cad-navy);font-size:1.6rem;font-weight:600;text-transform:uppercase}
+.cad-band .cad-band__quote{margin-bottom:1.1rem;font-size:1.15rem;font-weight:400;text-transform:none}
+@media (max-width:760px){.cad-band__inner{grid-template-columns:1fr}.cad-band__emblem{display:none}.cad-band p{font-size:1.15rem}}
+
+/* ---------- Títulos de sección y noticias ---------- */
+.cad-news{padding-top:1.5rem;padding-bottom:1rem}
+.cad-title{margin:0 0 1.6rem;color:var(--cad-title);font-size:1.75rem;font-weight:600;text-align:center;text-transform:uppercase}
+.cad-posts{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;list-style:none;margin:0;padding:0}
+.cad-post{height:100%;display:flex;flex-direction:column;background:#fff;border-radius:2.5px;box-shadow:0 15px 25px -10px rgba(0,0,0,.18),0 0 0 1px #ececec;overflow:hidden}
+.cad-post img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:#e8eef3}
+.cad-post__body{display:flex;flex-direction:column;flex:1;padding:1.1rem 1.25rem 1.3rem}
+.cad-post h3{margin:0 0 .7rem;font-size:.9375rem;font-weight:600;line-height:1.5;text-transform:uppercase}
+.cad .cad-post h3 a{color:var(--cad-link);text-decoration:none}
+.cad .cad-post h3 a:hover{text-decoration:underline}
+.cad-post p{margin:0 0 1rem;line-height:1.45;font-size:.875rem}
+.cad .cad-more{margin-top:auto;align-self:flex-start;color:var(--cad-ink);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;border-bottom:2px solid var(--cad-gold)}
+.cad .cad-more:hover{color:var(--cad-link)}
+.cad-all{margin:1.4rem 0 .5rem;text-align:center;font-size:.875rem}
+@media (max-width:900px){.cad-posts{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.cad-posts{grid-template-columns:1fr}}
+
+/* ---------- Botones ---------- */
+.cad .cad-btn{display:inline-block;padding:.55rem 1.1rem;border:2px solid;border-radius:3px;font:700 .75rem/1.2 "Open Sans",sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
+.cad .cad-btn:hover{text-decoration:underline;text-underline-offset:.2em}
+.cad .cad-btn--green{background:var(--cad-green);border-color:var(--cad-green);color:#fff}
+.cad .cad-btn--green:hover{background:#1f5f23}
+.cad .cad-btn--blue{background:var(--cad-link);border-color:var(--cad-link);color:#fff}
+.cad .cad-btn--blue:hover{background:#124d72}
+.cad .cad-btn--white{background:#fff;border-color:var(--cad-navy);color:var(--cad-navy)}
+
+/* ---------- Bloques promocionales ---------- */
+.cad-promo{margin:2rem 0;padding:2.5rem 1rem;text-align:center}
+.cad-promo__inner{max-width:640px;margin:0 auto}
+.cad-promo h2{margin:0 0 .5rem;color:#000;font-size:2rem;font-weight:600;text-transform:uppercase}
+.cad-promo p{margin:0 0 1rem;color:var(--cad-ink);font-size:.875rem}
+.cad-promo__logo{font:600 2.6rem/1 Oswald,sans-serif!important;letter-spacing:.08em;color:var(--cad-green)!important;margin-bottom:.4rem!important}
+.cad .cad-promo .cad-promo__sub{font:600 1.4rem Oswald,sans-serif;text-transform:uppercase;color:var(--cad-ink)}
+.cad-promo--famud{background:linear-gradient(90deg,#fbdbd8,#f6ead3,#f3f7d3,#d7f1e2,#d0edf5,#d7deef,#f5d6f2)}
+.cad-promo--famud h2{font-size:1.5rem;color:#333}
+.cad-promo--iccad{background:#fff;border-top:5px solid var(--cad-sky-deep);border-bottom:5px solid var(--cad-sky-deep)}
+.cad-promo__row{max-width:var(--cad-wrap);margin:0 auto;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2rem}
+.cad-promo__emblem{width:120px;height:146px}
+@media (max-width:760px){.cad-promo__row{grid-template-columns:1fr}.cad-promo__emblem{display:none}}
+
+/* ---------- Videos ---------- */
+.cad-videos{padding-top:1.5rem;padding-bottom:1rem}
+.cad-videos__list{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none;margin:0;padding:0}
+.cad-videos figure{margin:0}
+.cad-videos .video-wrap{max-width:none}
+.cad-videos figcaption{margin-top:.5rem;color:var(--cad-title);font:400 1rem/1.3 Oswald,sans-serif;text-transform:uppercase}
+@media (max-width:900px){.cad-videos__list{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.cad-videos__list{grid-template-columns:1fr}}
+
+/* ---------- Radio CAD / CAD Play ---------- */
+.cad-media{display:grid;grid-template-columns:1fr 3fr;gap:28px;align-items:center;padding-top:1.5rem;padding-bottom:1.5rem}
+.cad-media::before{grid-column:1/-1}
+.cad-media__intro{text-align:center}
+.cad-media__emblem{width:120px;height:120px}
+.cad-media__intro h2{margin:.4rem 0 .2rem;color:#000;font-size:1.4rem;font-weight:600;text-transform:uppercase}
+.cad-media__intro p{margin:0;font-size:.8125rem}
+.cad-media__list{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none;margin:0;padding:0;text-align:center}
+.cad-media__list svg{width:52px;height:52px;color:var(--cad-icon);margin-bottom:.8rem}
+.cad-media__list h3{margin:0 0 .5rem;color:#000;font-size:2rem;font-weight:400;text-transform:uppercase}
+.cad-media__list p{margin:0 0 .6rem;color:#555;font-size:.8125rem}
+.cad .cad-media__list a{font-size:.8125rem;font-weight:600}
+@media (max-width:900px){.cad-media{grid-template-columns:1fr}}
+@media (max-width:600px){.cad-media__list{grid-template-columns:1fr}}
+
+/* ---------- PROFEDES ---------- */
+.cad-profedes{display:grid;grid-template-columns:1fr 2fr 1fr;gap:28px;align-items:center;padding-top:1.5rem;padding-bottom:1.5rem;text-align:center}
+.cad-profedes::before{grid-column:1/-1}
+.cad-profedes__emblem{width:100%;max-width:220px;height:auto;aspect-ratio:1/1;margin:0 auto}
+.cad-profedes h2{margin:0 0 .8rem;color:var(--cad-green-title);font-size:2rem;font-weight:600}
+.cad-profedes h2 span{display:block;margin-top:.5rem;color:var(--cad-title);font-size:1.4rem;text-transform:uppercase}
+.cad-profedes p{margin:0 0 1rem;font-size:.875rem}
+@media (max-width:760px){.cad-profedes{grid-template-columns:1fr}.cad-profedes__emblem{display:none}}
+
+/* ---------- FUNCAD ---------- */
+.cad-funcad{padding-top:1.5rem;padding-bottom:2.5rem;text-align:center}
+.cad-funcad h2{margin:2rem 0 1.5rem;color:#000;font-size:1.6rem;font-weight:600}
+.cad-funcad h2 span{display:block;max-width:22em;margin:.5rem auto 0;color:var(--cad-ink);font:400 .8125rem/1.5 "Open Sans",sans-serif;text-transform:uppercase}
+
+/* ---------- Afiliadas ---------- */
+.cad-afiliadas{padding-top:1.5rem;padding-bottom:2.5rem}
+.cad-afiliadas__nota{margin:-.8rem 0 1.4rem;text-align:center;color:#555;font-size:.8125rem}
+.cad-afiliadas__list{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.cad-afiliadas__list li{display:grid;place-items:center;min-height:100px;padding:1rem;border:1px solid #dcdcdc;border-radius:4px;background:#fff;color:var(--cad-navy);font:600 1.1rem Oswald,sans-serif;text-transform:uppercase;text-align:center;box-shadow:inset 0 -4px 0 var(--cad-sky-deep)}
+@media (max-width:760px){.cad-afiliadas__list{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- Pie ---------- */
+.cad-footer{max-width:none;margin:0;padding:2.5rem 0 1.25rem;border:0;color:#000}
+.cad-footer__cols{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.cad-footer h2{margin:0 0 .8rem;color:#000;font-size:1.75rem;font-weight:600;text-transform:uppercase}
+.cad-footer p,.cad-footer address{margin:0 0 .5rem;font-style:normal;font-size:.8125rem;line-height:1.7}
+.cad-footer__org{font:600 1rem Oswald,sans-serif!important;text-transform:uppercase}
+.cad .cad-footer a{color:#000}
+.cad-subscribe{background:transparent;padding:0;max-width:20rem}
+.cad-subscribe label{margin:.6rem 0 .2rem;font-size:.8125rem}
+.cad-subscribe input{padding:.4rem .5rem;border-color:var(--cad-navy);font-size:.875rem}
+.cad-subscribe input[aria-invalid="true"]{border:2px solid #7a0d0d}
+.cad .cad-subscribe button{margin-top:.75rem;padding:.55rem 1.1rem;background:var(--cad-gold);color:#1f1a12;border:2px solid #6b5a3a;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}
+.cad .cad-subscribe button:hover{background:#b89a66}
+.cad-footer .cad-help{margin:.2rem 0 0;font-size:.75rem;color:#14283a}
+.cad-footer .cad-error{margin:.25rem 0 0;color:#7a0d0d;font-weight:700;font-size:.8125rem}
+.cad-footer .cad-status{min-height:1.4rem;margin-top:.4rem;color:#0b3d17;font-weight:700}
+.cad-footer__social{display:flex;flex-wrap:wrap;gap:.15rem 1rem;list-style:none;margin:0 0 .8rem;padding:0;font-size:.8125rem}
+.cad .cad-footer__social a{display:inline-block;padding:.15rem 0;font-weight:700}
+.cad .cad-footer__legal{margin:1.8rem auto 0;padding-top:.9rem;border-top:1px solid rgba(11,42,69,.35);font-size:.75rem;color:#14283a}
+@media (max-width:800px){.cad-footer__cols{grid-template-columns:1fr}}

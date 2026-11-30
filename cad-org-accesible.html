@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maqueta académica accesible inspirada en la página de inicio de la Confederación Argentina de Deportes.">
+  <title>Inicio · Confederación Argentina de Deportes (maqueta accesible)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Open+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/cad.css">
+  <script src="js/cad.js" defer></script>
+</head>
+<body class="cad">
+  <!-- Escudo decorativo reutilizable (dibujo propio, no es el logo oficial) -->
+  <svg class="cad-defs" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="escudo" viewBox="0 0 100 120">
+      <path d="M50 3l44 15v42c0 30-20 47-44 57C26 107 6 90 6 60V18z" fill="#14181f"/>
+      <path d="M50 11l36 12v37c0 25-16 39-36 48-20-9-36-23-36-48V23z" fill="#fff"/>
+      <path d="M17 40h66v15H17zM18 69h64a40 40 0 0 1-6 14H24a40 40 0 0 1-6-14z" fill="#74b9e6"/>
+      <circle cx="50" cy="62" r="6.5" fill="#d9b453"/>
+      <path d="M22 28h56" stroke="#14181f" stroke-width="5"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <aside class="cad-aviso" aria-label="Aviso de maqueta">
+    <p>Maqueta académica accesible: no es el sitio oficial de la CAD. <a href="index.html">Volver al índice del proyecto</a></p>
+  </aside>
+
+  <header class="cad-header">
+
+    <div class="cad-topbar">
+      <div class="cad-wrap cad-topbar__inner">
+        <form class="cad-search" role="search" aria-label="Buscar en el sitio" data-search-form>
+          <button type="submit"><svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="visually-hidden">Buscar</span></button>
+          <label for="cad-q" class="visually-hidden">Buscar en el sitio</label>
+          <input id="cad-q" name="q" type="search" placeholder="Buscar" autocomplete="off">
+          <p class="cad-search__status" role="status"></p>
+        </form>
+        <ul class="cad-topbar__links" aria-label="Accesos rápidos">
+          <li><a href="https://cad.org.ar/cad-play/">CAD Play</a></li>
+          <li><a href="cad-org-accesible.html" aria-current="page">CAD en español</a></li>
+          <li><a href="https://cad.org.ar/home/" lang="en" hreflang="en">CAD in English</a></li>
+        </ul>
+        <ul class="cad-social" aria-label="Redes sociales">
+          <li><a href="https://twitter.com/CAD_Deportes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="visually-hidden">X, antes Twitter (sitio externo)</span></a></li>
+          <li><a href="https://www.facebook.com/CAD.Deportes/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v6h4v-6h3l.6-4H14V9c0-.6.4-1 1-1z" fill="currentColor"/></svg><span class="visually-hidden">Facebook (sitio externo)</span></a></li>
+          <li><a href="https://www.instagram.com/cad_deportesok/"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span class="visually-hidden">Instagram (sitio externo)</span></a></li>
+          <li><a href="https://www.youtube.com/channel/UCWvgdNKbPcVYcA0RsSlOS3A"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#c9ad7d"/></svg><span class="visually-hidden">YouTube (sitio externo)</span></a></li>
+          <li><a href="https://www.flickr.com/photos/cad_deportes/"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="7" cy="12" r="4" fill="currentColor"/><circle cx="17" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span class="visually-hidden">Flickr (sitio externo)</span></a></li>
+          <li><a href="https://api.whatsapp.com/send/?phone=5491150124866"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M9 8.5c0 3.5 2.8 6.5 6.5 6.5l1-1.5-2-1-1 .8a5 5 0 0 1-2.8-2.8l.8-1-1-2z" fill="currentColor"/></svg><span class="visually-hidden">WhatsApp (sitio externo)</span></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cad-masthead">
+      <a class="cad-logo" href="cad-org-accesible.html">
+        <svg class="cad-logo__emblem" aria-hidden="true" focusable="false"><use href="#escudo"/></svg>
+        <span class="visually-hidden">Confederación Argentina de Deportes, inicio</span>
+      </a>
+
+      <button class="cad-menu-btn" type="button" aria-expanded="false" aria-controls="cad-menu" data-menu-toggle>
+        <span class="cad-menu-btn__icon" aria-hidden="true"></span>Menú
+      </button>
+
+      <nav class="cad-nav" id="cad-menu" aria-label="Principal" data-menu>
+        <ul class="cad-nav__list">
+          <li><a href="cad-org-accesible.html" aria-current="page">Inicio</a></li>
+          <li class="has-sub">
+            <button type="button" aria-expanded="false" aria-controls="sub-institucional" data-sub-toggle>Institucional</button>
+            <ul id="sub-institucional" class="cad-sub" hidden>
+              <li><a href="https://cad.org.ar/vision-y-mision/">Visión y misión</a></li>
+              <li><a href="https://cad.org.ar/objetivos-de-gestion/">Objetivos de gestión</a></li>
+              <li><a href="https://cad.org.ar/historia/">Historia de la CAD</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" aria-expanded="false" aria-controls="sub-legislacion" data-sub-toggle>Legislación deportiva</button>
+            <ul id="sub-legislacion" class="cad-sub" hidden>
+              <li><a href="https://cad.org.ar/estatuto-social/">Estatuto social</a></li>
+              <li><a href="https://cad.org.ar/leyes-vigentes/">Legislación deportiva vigente</a></li>
+              <li><a href="https://cad.org.ar/legislacion-deportiva/proyectos-legislativos-impulsados-por-cad/">Proyectos legislativos en debate en el Congreso de la Nación</a></li>
+              <li><a href="https://cad.org.ar/reglamentos-deportivos/">Reglamentos deportivos</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" aria-expanded="false" aria-controls="sub-universo" data-sub-toggle>Universo CAD</button>
+            <ul id="sub-universo" class="cad-sub" hidden>
+              <li><a href="https://cad.org.ar/comunidad-cad/">Comunidad CAD</a></li>
+              <li><a href="https://cad.org.ar/entidades/">Entidades</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" aria-expanded="false" aria-controls="sub-noticias" data-sub-toggle>Noticias</button>
+            <ul id="sub-noticias" class="cad-sub" hidden>
+              <li><a href="https://cad.org.ar/noticias/">Todas las noticias</a></li>
+              <li><a href="https://cad.org.ar/category/actividades-institucionales/">Actividades institucionales</a></li>
+              <li><a href="https://cad.org.ar/category/noticias-institucionales/">Noticias institucionales</a></li>
+              <li><a href="https://cad.org.ar/category/noticias-deportivas/">Noticias deportivas</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" aria-expanded="false" aria-controls="sub-media" data-sub-toggle>CAD Media</button>
+            <ul id="sub-media" class="cad-sub" hidden>
+              <li><a href="https://cad.org.ar/cad-play/">CAD Play</a></li>
+              <li><a href="https://cad.org.ar/radio-cad/">Radio CAD</a></li>
+            </ul>
+          </li>
+          <li><a href="https://cad.org.ar/cad-federal/">CAD Federal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <h1 class="visually-hidden">Confederación Argentina de Deportes: inicio</h1>
+
+    <!-- Carrusel superior: sin avance automático; se desplaza con los botones, el teclado o un gesto -->
+    <section class="cad-wrap cad-featured" aria-labelledby="destacadas-titulo" data-rail>
+      <h2 id="destacadas-titulo" class="visually-hidden">Noticias destacadas</h2>
+      <div class="cad-rail-controls">
+        <button type="button" class="cad-rail-prev" data-rail-prev aria-label="Destacadas anteriores"><span aria-hidden="true">‹</span></button>
+        <button type="button" class="cad-rail-next" data-rail-next aria-label="Más destacadas"><span aria-hidden="true">›</span></button>
+      </div>
+      <ul class="cad-featured__track" data-rail-track tabindex="0" aria-label="Noticias destacadas, desplazable horizontalmente">
+        <li><a class="cad-tile" href="https://cad.org.ar/seis-surfistas-argentinos-van-por-todo-en-el-mundial-de-punta-rocas/"><img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=600&h=560&q=70" alt="" width="600" height="560"><span class="cad-tile__title">Seis surfistas argentinos van por todo en el Mundial de Punta Rocas</span></a></li>
+        <li><a class="cad-tile" href="https://cad.org.ar/nicolas-amendola-consiguio-un-historico-podio-mundial-en-natacion-adaptada/"><img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=600&h=560&q=70" alt="" width="600" height="560"><span class="cad-tile__title">Nicolás Améndola consiguió un histórico podio mundial en natación adaptada</span></a></li>
+        <li><a class="cad-tile" href="https://cad.org.ar/diez-jugadoras-argentinas-disputaran-el-cuadro-principal-del-wta-125-de-buenos-aires/"><img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=600&h=560&q=70" alt="" width="600" height="560"><span class="cad-tile__title">Diez jugadoras argentinas disputarán el cuadro principal del WTA 125 de Buenos Aires</span></a></li>
+        <li><a class="cad-tile" href="https://cad.org.ar/la-seleccion-argentina-de-voley-ya-conoce-sus-rivales-para-el-mundial-2027/"><img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?auto=format&fit=crop&w=600&h=560&q=70" alt="" width="600" height="560"><span class="cad-tile__title">La Selección Argentina de vóley ya conoce sus rivales para el Mundial 2027</span></a></li>
+        <li><a class="cad-tile" href="https://cad.org.ar/gran-convocatoria-y-destacados-resultados-en-el-campeonato-argentino-de-bowling-palos-chicos/"><img src="https://images.unsplash.com/photo-1538511059256-46e76f13f071?auto=format&fit=crop&w=600&h=560&q=70" alt="" width="600" height="560"><span class="cad-tile__title">Gran convocatoria y destacados resultados en el Campeonato Argentino de Bowling Palos Chicos</span></a></li>
+        <li><a class="cad-tile" href="https://cad.org.ar/matias-garcia-se-consagro-campeon-del-super-8-de-kickboxing-en-uruguay/"><img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=600&h=560&q=70" alt="" width="600" height="560"><span class="cad-tile__title">Matías García se consagró campeón del Súper 8 de kickboxing en Uruguay</span></a></li>
+      </ul>
+    </section>
+
+    <!-- Cuatro ejes -->
+    <section class="cad-wrap cad-pillars" aria-labelledby="ejes-titulo">
+      <h2 id="ejes-titulo" class="visually-hidden">Ejes de trabajo</h2>
+      <ul class="cad-pillars__list">
+        <li>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 64 64"><circle cx="32" cy="32" r="20" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M32 12v40M12 32h40M18 18c9 7 19 7 28 0M18 46c9-7 19-7 28 0" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+          <h3>Todos los deportes</h3>
+          <p>Somos la Entidad en la República Argentina que nuclea a todos los deportes en general.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 64 64"><circle cx="18" cy="24" r="6" fill="currentColor"/><circle cx="46" cy="24" r="6" fill="currentColor"/><circle cx="32" cy="20" r="8" fill="currentColor"/><path d="M6 46c0-8 5-13 12-13 3 0 5 1 7 2M58 46c0-8-5-13-12-13-3 0-5 1-7 2M18 48c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg>
+          <h3>Comunidad deportiva</h3>
+          <p>Para construir un deporte adecuado a la evolución de los nuevos contextos sociales, económicos y culturales.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 64 64"><rect x="4" y="14" width="56" height="36" rx="4" fill="currentColor"/><path d="M12 32l10-8 9 4 7-4 9 4 7 5-8 9-5-3-5 4-5-3-5 3-6-6z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
+          <h3>Economía colaborativa</h3>
+          <p>Trabajamos en la conformación de un nuevo concepto económico y social.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 64 64"><path d="M6 56V30l14-8v8l14-8v8l14-8V8h10v48z" fill="currentColor"/></svg>
+          <h3>Industria del deporte</h3>
+          <p>Auspiciamos nuevas estrategias con el objeto de resignificar el valor social y económico del deporte.</p>
+        </li>
+      </ul>
+    </section>
+
+    <aside class="cad-band" aria-label="Quiénes somos">
+      <div class="cad-band__inner">
+        <svg class="cad-band__emblem" aria-hidden="true" focusable="false"><use href="#escudo"/></svg>
+        <p>La Confederación Argentina de Deportes es la entidad en la República Argentina que nuclea a todos los deportes en general, olímpicos, no olímpicos, no tradicionales, a los sectores, a los municipios y a las provincias, a través de sus confederaciones provinciales, con una perspectiva de género e igualdad.</p>
+        <svg class="cad-band__emblem" aria-hidden="true" focusable="false"><use href="#escudo"/></svg>
+      </div>
+    </aside>
+
+    <section class="cad-wrap cad-news" aria-labelledby="deportivas-titulo">
+      <h2 id="deportivas-titulo" class="cad-title">Últimas noticias deportivas</h2>
+      <ul class="cad-posts">
+        <li><article class="cad-post">
+          <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?auto=format&fit=crop&w=600&h=400&q=70" alt="" width="600" height="400">
+          <div class="cad-post__body">
+            <h3><a href="https://cad.org.ar/argentina-sera-sede-del-mundial-de-bochas-femenino-senior-y-mixto-en-2027/">Argentina será sede del Mundial de Bochas femenino sénior y mixto en 2027</a></h3>
+            <p>La ciudad cordobesa de San Francisco recibirá el Mundial de Bochas femenino sénior y mixto, que se disputará del 9 al 13 de marzo de 2027. El certamen contará con la participación de aproximadamente 200 atletas…</p>
+            <a class="cad-more" href="https://cad.org.ar/argentina-sera-sede-del-mundial-de-bochas-femenino-senior-y-mixto-en-2027/" aria-hidden="true" tabindex="-1">Leer más</a>
+          </div>
+        </article></li>
+        <li><article class="cad-post">
+          <img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=600&h=400&q=70" alt="" width="600" height="400">
+          <div class="cad-post__body">
+            <h3><a href="https://cad.org.ar/bronce-para-fernanda-russo-en-el-campeonato-de-las-americas/">Bronce para Fernanda Russo en el Campeonato de las Américas</a></h3>
+            <p>La tiradora riojana Fernanda Russo consiguió la medalla de bronce en la prueba de rifle de aire femenino a 10 metros, durante el XV Campeonato de las Américas de Tiro Deportivo, que se desarrolla en Lima, Perú…</p>
+            <a class="cad-more" href="https://cad.org.ar/bronce-para-fernanda-russo-en-el-campeonato-de-las-americas/" aria-hidden="true" tabindex="-1">Leer más</a>
+          </div>
+        </article></li>
+        <li><article class="cad-post">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=600&h=400&q=70" alt="" width="600" height="400">
+          <div class="cad-post__body">
+            <h3><a href="https://cad.org.ar/esteban-britos-el-vecino-de-almirante-brown-que-convirtio-una-tragedia-en-una-historia-de-superacion-a-traves-del-deporte/">Esteban Britos, el vecino de Almirante Brown que convirtió una tragedia en una historia de superación a través del deporte</a></h3>
+            <p>Esteban Britos tiene 77 años, vive en Rafael Calzada y su historia está marcada por una tragedia que pudo terminar con su vida…</p>
+            <a class="cad-more" href="https://cad.org.ar/esteban-britos-el-vecino-de-almirante-brown-que-convirtio-una-tragedia-en-una-historia-de-superacion-a-traves-del-deporte/" aria-hidden="true" tabindex="-1">Leer más</a>
+          </div>
+        </article></li>
+      </ul>
+      <p class="cad-all"><a href="https://cad.org.ar/category/noticias-deportivas/">Ver todas las noticias deportivas</a></p>
+    </section>
+
+    <aside class="cad-band" aria-label="Iniciativa legislativa ciudadana">
+      <div class="cad-band__inner">
+        <svg class="cad-band__emblem" aria-hidden="true" focusable="false"><use href="#escudo"/></svg>
+        <p>La Confederación Argentina de Deportes, a través del ejercicio de los derechos y de los mecanismos que otorga la Constitución Nacional a la ciudadanía, propone una iniciativa legislativa ciudadana a nivel nacional para debatir libre y democráticamente en el Congreso de la Nación un proyecto de ley que derogue el capítulo XIII del DNU 70/2023 y restituya en la Ley Nacional del Deporte la estructura social, comunitaria y económica que queremos para el deporte de nuestro país.</p>
+        <svg class="cad-band__emblem" aria-hidden="true" focusable="false"><use href="#escudo"/></svg>
+      </div>
+    </aside>
+
+    <section class="cad-promo cad-promo--famud" aria-labelledby="famud-titulo">
+      <div class="cad-promo__inner">
+        <p class="cad-promo__logo" aria-hidden="true">FAMUD</p>
+        <h2 id="famud-titulo"><span class="visually-hidden">FAMUD: </span>Foro Argentino de la Mujer en el Deporte</h2>
+        <p>El Foro Argentino de la Mujer en el Deporte es un espacio conformado por diversos colectivos de participación plural de mujeres, géneros y disidencias.</p>
+        <a class="cad-btn cad-btn--green" href="https://www.famud-cad.org.ar/">Visitar FAMUD <span class="visually-hidden">(sitio externo)</span></a>
+      </div>
+    </section>
+
+    <section class="cad-wrap cad-videos cad-sep" aria-labelledby="videos-titulo">
+      <h2 id="videos-titulo" class="cad-title">Videos destacados</h2>
+      <ul class="cad-videos__list">
+        <li><figure>
+          <div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/x5E6MesuF64" title="Video: Confederación Argentina de Deportes, 100 años" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+          <figcaption>Confederación Argentina de Deportes: 100 años</figcaption>
+        </figure></li>
+        <li><figure>
+          <div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/foiXGttxkL8" title="Video: ADN Deportivo, el programa oficial de la CAD" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+          <figcaption>ADN Deportivo: el programa oficial de la CAD</figcaption>
+        </figure></li>
+        <li><figure>
+          <div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/b9fRluDocnA" title="Video: Programa Federal de Deporte Sostenible" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+          <figcaption>Programa Federal de Deporte Sostenible</figcaption>
+        </figure></li>
+      </ul>
+      <p class="cad-all"><a href="https://www.youtube.com/channel/UCWvgdNKbPcVYcA0RsSlOS3A">Ver todos los videos <span class="visually-hidden">en YouTube (sitio externo)</span></a></p>
+    </section>
+
+    <section class="cad-wrap cad-media cad-sep" aria-labelledby="radio-titulo">
+      <div class="cad-media__intro">
+        <svg class="cad-media__emblem" aria-hidden="true" focusable="false" viewBox="0 0 120 120"><use href="#escudo" x="18" y="10" width="84" height="100"/><path d="M14 66a46 46 0 0 1 92 0" fill="none" stroke="#14181f" stroke-width="9"/><rect x="6" y="60" width="18" height="34" rx="7" fill="#14181f"/><rect x="96" y="60" width="18" height="34" rx="7" fill="#14181f"/></svg>
+        <h2 id="radio-titulo">Radio CAD</h2>
+        <p>La radio oficial de la Confederación Argentina de Deportes.</p>
+      </div>
+      <ul class="cad-media__list">
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="currentColor"/><path d="M12 18c9-3 17-2 24 2M14 25c7-2 14-1 19 2M15 31c6-1 11 0 15 2" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><h3>En Spotify</h3><p>Escuchá todas las entrevistas.</p><a href="https://open.spotify.com/show/2lQpRMJNNsTpPtJ8W49bwJ">Radio CAD en Spotify <span class="visually-hidden">(sitio externo)</span></a></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><rect x="3" y="9" width="42" height="30" rx="8" fill="currentColor"/><path d="M20 17l11 7-11 7z" fill="#fff"/></svg><h3>En YouTube</h3><p>Mirá entrevistas y programas completos.</p><a href="https://www.youtube.com/channel/UCU9M0Os2tHc0t3tHMgPcsZQ">Radio CAD en YouTube <span class="visually-hidden">(sitio externo)</span></a></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><rect x="17" y="4" width="14" height="26" rx="7" fill="currentColor"/><path d="M10 22a14 14 0 0 0 28 0M24 36v8M16 44h16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg><h3>En vivo</h3><p>Escuchá las 24 horas del día.</p><a href="https://cad.org.ar/radio-cad/">Escuchar Radio CAD en vivo</a></li>
+      </ul>
+    </section>
+
+    <section class="cad-wrap cad-news cad-sep" aria-labelledby="institucionales-titulo">
+      <h2 id="institucionales-titulo" class="cad-title">Últimas noticias institucionales</h2>
+      <ul class="cad-posts">
+        <li><article class="cad-post">
+          <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=600&h=400&q=70" alt="" width="600" height="400">
+          <div class="cad-post__body">
+            <h3><a href="https://cad.org.ar/argentina-va-por-el-tricampeonato-en-el-panamericano-de-softbol/">Argentina va por el tricampeonato en el Panamericano de sóftbol</a></h3>
+            <p>La selección masculina de sóftbol de Argentina, con mayoría de jugadores entrerrianos, ya conoce sus rivales para el Campeonato Panamericano, que se disputará del 21 al 28 de febrero en Montería, Colombia…</p>
+            <a class="cad-more" href="https://cad.org.ar/argentina-va-por-el-tricampeonato-en-el-panamericano-de-softbol/" aria-hidden="true" tabindex="-1">Leer más</a>
+          </div>
+        </article></li>
+        <li><article class="cad-post">
+          <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=600&h=400&q=70" alt="" width="600" height="400">
+          <div class="cad-post__body">
+            <h3><a href="https://cad.org.ar/la-camara-de-diputados-de-la-nacion-dio-un-paso-clave-para-el-futuro-del-deporte-argentino/">La Cámara de Diputados de la Nación dio un paso clave para el futuro del deporte argentino</a></h3>
+            <p>Las Comisiones de Deportes y de Comunicación e Informática aprobaron el dictamen de mayoría del proyecto de ley que propone recuperar la autonomía del Ente Nacional de Alto Rendimiento Deportivo (ENARD)…</p>
+            <a class="cad-more" href="https://cad.org.ar/la-camara-de-diputados-de-la-nacion-dio-un-paso-clave-para-el-futuro-del-deporte-argentino/" aria-hidden="true" tabindex="-1">Leer más</a>
+          </div>
+        </article></li>
+        <li><article class="cad-post">
+          <img src="https://images.unsplash.com/photo-1538511059256-46e76f13f071?auto=format&fit=crop&w=600&h=400&q=70" alt="" width="600" height="400">
+          <div class="cad-post__body">
+            <h3><a href="https://cad.org.ar/la-liga-argentina-de-bowling-recibio-la-bandera-de-la-confederacion-argentina-de-deportes/">La Liga Argentina de Bowling recibió la bandera de la Confederación Argentina de Deportes</a></h3>
+            <p>En un gesto institucional significativo, la Confederación Argentina de Deportes entregó su bandera a la Liga Argentina de Bowling, una de las tantas instituciones afiliadas a la CAD…</p>
+            <a class="cad-more" href="https://cad.org.ar/la-liga-argentina-de-bowling-recibio-la-bandera-de-la-confederacion-argentina-de-deportes/" aria-hidden="true" tabindex="-1">Leer más</a>
+          </div>
+        </article></li>
+      </ul>
+      <p class="cad-all"><a href="https://cad.org.ar/noticias/">Ver todas las noticias</a></p>
+    </section>
+
+    <section class="cad-promo cad-promo--iccad" aria-labelledby="iccad-titulo">
+      <div class="cad-promo__row">
+        <svg class="cad-promo__emblem" aria-hidden="true" focusable="false"><use href="#escudo"/></svg>
+        <div class="cad-promo__inner">
+          <h2 id="iccad-titulo">ICCAD – Campus virtual</h2>
+          <p class="cad-promo__sub">Capacitación online</p>
+          <p>Instituto de Capacitación de la Confederación Argentina de Deportes</p>
+          <a class="cad-btn cad-btn--blue" href="https://www.iccad.org.ar/">Visitar ICCAD <span class="visually-hidden">(sitio externo)</span></a>
+        </div>
+        <svg class="cad-promo__emblem" aria-hidden="true" focusable="false"><use href="#escudo"/></svg>
+      </div>
+    </section>
+
+    <section class="cad-wrap cad-profedes cad-sep" aria-labelledby="profedes-titulo">
+      <svg class="cad-profedes__emblem" aria-hidden="true" focusable="false" viewBox="0 0 140 140"><circle cx="70" cy="72" r="58" fill="none" stroke="#7cbf52" stroke-width="7"/><path d="M28 30c-8-10-6-22 4-26 6 10 4 20-4 26zM112 30c8-10 6-22-4-26-6 10-4 20 4 26z" fill="#7cbf52"/><use href="#escudo" x="35" y="30" width="70" height="84"/></svg>
+      <div class="cad-profedes__text">
+        <h2 id="profedes-titulo">PROFEDES <span>Programa Federal de Deporte Sostenible</span></h2>
+        <p>La Confederación Argentina de Deportes promueve el cuidado del medio ambiente.</p>
+        <a class="cad-btn cad-btn--green" href="https://cad.org.ar/profedes">Visitar PROFEDES</a>
+      </div>
+      <svg class="cad-profedes__emblem" aria-hidden="true" focusable="false" viewBox="0 0 140 140"><circle cx="70" cy="72" r="58" fill="none" stroke="#7cbf52" stroke-width="7"/><path d="M28 30c-8-10-6-22 4-26 6 10 4 20-4 26zM112 30c8-10 6-22-4-26-6 10-4 20 4 26z" fill="#7cbf52"/><use href="#escudo" x="35" y="30" width="70" height="84"/></svg>
+    </section>
+
+    <section class="cad-wrap cad-news cad-sep" aria-labelledby="historias-titulo">
+      <h2 id="historias-titulo" class="cad-title">Historias de vida</h2>
+      <ul class="cad-posts">
+        <li><article class="cad-post">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=600&h=400&q=70" alt="" width="600" height="400">
+          <div class="cad-post__body">
+            <h3><a href="https://cad.org.ar/esteban-britos-el-vecino-de-almirante-brown-que-convirtio-una-tragedia-en-una-historia-de-superacion-a-traves-del-deporte/">Esteban Britos, el vecino de Almirante Brown que convirtió una tragedia en una historia de superación a través del deporte</a></h3>
+            <p>Esteban Britos tiene 77 años, vive en Rafael Calzada y su historia está marcada por una tragedia que pudo terminar con su vida…</p>
+            <a class="cad-more" href="https://cad.org.ar/esteban-britos-el-vecino-de-almirante-brown-que-convirtio-una-tragedia-en-una-historia-de-superacion-a-traves-del-deporte/" aria-hidden="true" tabindex="-1">Leer más</a>
+          </div>
+        </article></li>
+        <li><article class="cad-post">
+          <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=600&h=400&q=70" alt="" width="600" height="400">
+          <div class="cad-post__body">
+            <h3><a href="https://cad.org.ar/briana-aguilar-llego-al-oro-en-los-juegos-panamericanos-de-jovenes-sordos/">Briana Aguilar llegó al oro en los Juegos Panamericanos de jóvenes sordos</a></h3>
+            <p>Con apenas 14 años, Briana Aguilar alcanzó uno de los logros más importantes de su trayectoria deportiva: la joven nadadora obtuvo la medalla de oro en los Juegos Panamericanos de Jóvenes Sordos, disputados en Ecuador…</p>
+            <a class="cad-more" href="https://cad.org.ar/briana-aguilar-llego-al-oro-en-los-juegos-panamericanos-de-jovenes-sordos/" aria-hidden="true" tabindex="-1">Leer más</a>
+          </div>
+        </article></li>
+        <li><article class="cad-post">
+          <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?auto=format&fit=crop&w=600&h=400&q=70" alt="" width="600" height="400">
+          <div class="cad-post__body">
+            <h3><a href="https://cad.org.ar/el-adolescente-cordobes-con-ame-que-se-prepara-para-jugar-el-mundial-de-powerchair/">El adolescente cordobés con AME que se prepara para jugar el Mundial de powerchair</a></h3>
+            <p>Lorenzo Lipari tiene 13 años, fue diagnosticado con atrofia muscular espinal y encontró en el powerchair una manera de seguir ligado a su pasión por el fútbol…</p>
+            <a class="cad-more" href="https://cad.org.ar/el-adolescente-cordobes-con-ame-que-se-prepara-para-jugar-el-mundial-de-powerchair/" aria-hidden="true" tabindex="-1">Leer más</a>
+          </div>
+        </article></li>
+      </ul>
+      <p class="cad-all"><a href="https://cad.org.ar/category/historias-de-vida/">Ver todas las historias de vida</a></p>
+    </section>
+
+    <section class="cad-wrap cad-funcad cad-sep" aria-labelledby="funcad-titulo">
+      <h2 id="funcad-titulo">FUNCAD <span>Fundación de la Confederación Argentina del Deporte</span></h2>
+      <a class="cad-btn cad-btn--blue" href="http://fundacioncad.org.ar/">Próximamente<span class="visually-hidden">: sitio de FUNCAD (externo)</span></a>
+    </section>
+
+    <section class="cad-wrap cad-media cad-sep" aria-labelledby="play-titulo">
+      <div class="cad-media__intro">
+        <svg class="cad-media__emblem" aria-hidden="true" focusable="false" viewBox="0 0 120 120"><use href="#escudo" x="14" y="4" width="84" height="100"/><rect x="62" y="72" width="50" height="34" rx="9" fill="#d32020"/><path d="M80 80l14 9-14 9z" fill="#fff"/></svg>
+        <h2 id="play-titulo">CAD Play</h2>
+        <p>El canal oficial de la Confederación Argentina de Deportes.</p>
+      </div>
+      <ul class="cad-media__list">
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><rect x="3" y="9" width="42" height="30" rx="8" fill="currentColor"/><path d="M20 17l11 7-11 7z" fill="#fff"/></svg><h3>En YouTube</h3><p>Escuchá todas las entrevistas.</p><a href="https://www.youtube.com/playlist?list=PLm1TLOUTaNHJYMQ7kaPxppdx-ao28P0QM">Entrevistas de CAD Play <span class="visually-hidden">en YouTube (sitio externo)</span></a></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><rect x="3" y="9" width="42" height="30" rx="8" fill="currentColor"/><path d="M20 17l11 7-11 7z" fill="#fff"/></svg><h3>En YouTube</h3><p>Mirá programas completos.</p><a href="https://cad.org.ar/cad-play/">Programas completos de CAD Play</a></li>
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48"><rect x="3" y="12" width="30" height="24" rx="4" fill="currentColor"/><path d="M33 20l12-7v22l-12-7z" fill="currentColor"/></svg><h3>En vivo</h3><p>Mirá la programación en vivo de 10 a 17.30.</p><a href="https://www.youtube.com/channel/UCWvgdNKbPcVYcA0RsSlOS3A">CAD Play en vivo <span class="visually-hidden">en YouTube (sitio externo)</span></a></li>
+      </ul>
+    </section>
+
+    <section class="cad-band cad-band--planear" aria-labelledby="planear-titulo">
+      <div class="cad-band__inner">
+        <svg class="cad-band__emblem" aria-hidden="true" focusable="false"><use href="#escudo"/></svg>
+        <div>
+          <h2 id="planear-titulo">Planear Deporte</h2>
+          <p class="cad-band__quote">“Red Solidaria para Cooperar y Desarrollar Actividades e Iniciativas Deportivas”</p>
+          <a class="cad-btn cad-btn--white" href="https://www.planeardeporte-cad.org.ar/">Visitá Planear Deporte <span class="visually-hidden">(sitio externo)</span></a>
+        </div>
+        <svg class="cad-band__emblem" aria-hidden="true" focusable="false"><use href="#escudo"/></svg>
+      </div>
+    </section>
+
+    <section class="cad-wrap cad-afiliadas cad-sep" aria-labelledby="afiliadas-titulo">
+      <h2 id="afiliadas-titulo" class="cad-title">Nuestras afiliadas</h2>
+      <p class="cad-afiliadas__nota">En esta maqueta los logos de las entidades se reemplazaron por las disciplinas que aparecen en las noticias.</p>
+      <ul class="cad-afiliadas__list">
+        <li>Bochas</li><li>Tiro deportivo</li><li>Bowling</li><li>Sóftbol</li>
+        <li>Vóley</li><li>Surf</li><li>Natación adaptada</li><li>Kickboxing</li>
+      </ul>
+      <p class="cad-all"><a href="https://cad.org.ar/entidades/">Ver todas las entidades afiliadas</a></p>
+    </section>
+  </main>
+
+  <footer class="cad-footer">
+    <div class="cad-wrap cad-footer__cols">
+      <section aria-labelledby="contacto-titulo">
+        <h2 id="contacto-titulo">Contacto</h2>
+        <p class="cad-footer__org">Confederación Argentina de Deportes</p>
+        <address>Hipólito Yrigoyen 1530, piso 10<br>Ciudad Autónoma de Buenos Aires, Argentina<br>
+          Teléfono: <a href="tel:+541150124866">011 5012-4866</a><br>
+          Correo: <a href="mailto:info@cad.org.ar">info@cad.org.ar</a></address>
+      </section>
+      <section aria-labelledby="suscribir-titulo">
+        <h2 id="suscribir-titulo">Suscribirse</h2>
+        <form class="cad-subscribe" data-subscribe-form novalidate>
+          <p class="cad-help" id="sus-help">Todos los campos son obligatorios.</p>
+          <label for="sus-nombre">Nombre</label>
+          <input id="sus-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="sus-help sus-nombre-error">
+          <p id="sus-nombre-error" class="cad-error" hidden></p>
+          <label for="sus-email">Correo electrónico</label>
+          <input id="sus-email" name="email" type="email" autocomplete="email" required aria-describedby="sus-email-ayuda sus-email-error">
+          <p id="sus-email-ayuda" class="cad-help">Ejemplo: nombre@dominio.com</p>
+          <p id="sus-email-error" class="cad-error" hidden></p>
+          <button type="submit">Suscribirse</button>
+          <p class="cad-status" role="status"></p>
+        </form>
+      </section>
+      <section aria-labelledby="redes-titulo">
+        <h2 id="redes-titulo">Redes sociales</h2>
+        <ul class="cad-footer__social">
+          <li><a href="https://www.facebook.com/CAD.Deportes/">Facebook <span class="visually-hidden">(sitio externo)</span></a></li>
+          <li><a href="https://twitter.com/CAD_Deportes">X (Twitter) <span class="visually-hidden">(sitio externo)</span></a></li>
+          <li><a href="https://www.instagram.com/cad_deportesok/">Instagram <span class="visually-hidden">(sitio externo)</span></a></li>
+          <li><a href="https://www.flickr.com/photos/cad_deportes/">Flickr <span class="visually-hidden">(sitio externo)</span></a></li>
+          <li><a href="https://www.youtube.com/channel/UCWvgdNKbPcVYcA0RsSlOS3A">YouTube <span class="visually-hidden">(sitio externo)</span></a></li>
+        </ul>
+        <p>Departamento de Comunicación de la Confederación Argentina de Deportes.</p>
+        <p><a href="https://whatsapp.com/channel/0029VaTghIp7IUYYSD8DiU1N">Seguí el canal de la CAD en WhatsApp <span class="visually-hidden">(sitio externo)</span></a></p>
+      </section>
+    </div>
+    <p class="cad-wrap cad-footer__legal">Trabajo práctico del Curso de Accesibilidad Web 2026. Maqueta académica inspirada en la página de inicio de cad.org.ar, con diseño y código propios, escudo dibujado para la maqueta y fotos ilustrativas de Unsplash. No es un sitio oficial y no está afiliada a la Confederación Argentina de Deportes.</p>
+  </footer>
+</body>
+</html>
