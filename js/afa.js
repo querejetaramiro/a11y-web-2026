@@ -18,25 +18,38 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Slider de destacados: sin avance automático, controles por botón.
-  const slider = document.querySelector("[data-slider]");
-  if (slider) {
-    const slides = [...slider.querySelectorAll("[data-slide]")];
-    const dots = [...slider.querySelectorAll("[data-dot]")];
-    const live = slider.querySelector("[data-slide-status]");
-    let index = 0;
-    const show = (i, announce = true) => {
-      index = (i + slides.length) % slides.length;
+  // Destacados: sin avance automático; se elige con la lista de la derecha.
+  const hero = document.querySelector("[data-hero]");
+  if (hero) {
+    const slides = [...hero.querySelectorAll("[data-slide]")];
+    const picks = [...hero.querySelectorAll("[data-pick]")];
+    const live = hero.querySelector("[data-slide-status]");
+    const show = (index, announce = true) => {
       slides.forEach((s, n) => { s.hidden = n !== index; });
-      dots.forEach((d, n) => d.setAttribute("aria-current", String(n === index)));
+      picks.forEach((p, n) => p.setAttribute("aria-current", String(n === index)));
       if (announce) {
         const title = slides[index].querySelector("h3").textContent;
         live.textContent = `Destacado ${index + 1} de ${slides.length}: ${title}`;
       }
     };
-    slider.querySelector("[data-prev]").addEventListener("click", () => show(index - 1));
-    slider.querySelector("[data-next]").addEventListener("click", () => show(index + 1));
-    dots.forEach((d, n) => d.addEventListener("click", () => show(n)));
+    picks.forEach((p, n) => p.addEventListener("click", () => show(n)));
     show(0, false);
   }
+
+  // Carriles horizontales: los botones desplazan una "página" de tarjetas.
+  document.querySelectorAll("[data-rail]").forEach(rail => {
+    const track = rail.querySelector("[data-rail-track]");
+    const prev = rail.querySelector("[data-rail-prev]");
+    const next = rail.querySelector("[data-rail-next]");
+    const update = () => {
+      prev.setAttribute("aria-disabled", String(track.scrollLeft <= 8));
+      next.setAttribute("aria-disabled", String(track.scrollLeft + track.clientWidth >= track.scrollWidth - 8));
+    };
+    const page = dir => track.scrollBy({ left: dir * track.clientWidth, behavior: "smooth" });
+    prev.addEventListener("click", () => page(-1));
+    next.addEventListener("click", () => page(1));
+    track.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
 });

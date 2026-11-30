@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Maqueta académica accesible de la página de inicio de la Asociación del Fútbol Argentino.">
+  <meta name="description" content="Maqueta académica accesible inspirada en la página de inicio de la Asociación del Fútbol Argentino.">
   <title>Inicio · AFA (maqueta accesible)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,800&family=Roboto:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/afa.css">
   <script src="js/main.js" defer></script>
@@ -15,22 +15,31 @@
 </head>
 <body class="afa">
   <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <p class="aviso">Maqueta académica accesible: no es el sitio oficial de AFA. <a href="index.html">Volver al índice del proyecto</a></p>
 
   <header class="afa-header">
-    <p class="aviso">Maqueta académica accesible: no es el sitio oficial de AFA. <a href="index.html">Volver al índice del proyecto</a></p>
     <a class="afa-logo" href="afa-accesible.html">
       <span class="afa-logo__stars" aria-hidden="true">★★★</span>
-      <span class="afa-logo__text">AFA</span>
+      <span class="afa-logo__text" aria-hidden="true">AFA</span>
       <span class="visually-hidden">Asociación del Fútbol Argentino, inicio</span>
     </a>
     <div class="afa-header__main">
-      <ul class="afa-utility" aria-label="Enlaces destacados">
-        <li><a class="afa-utility__mundial" href="https://www.afa.com.ar/es/posts/categories/copa-del-mundo-2026">Copa del Mundo 2026</a></li>
-        <li><a href="https://www.twitch.tv/afaestudio">AFA Estudio <span class="visually-hidden">(Twitch, sitio externo)</span></a></li>
-        <li><a href="https://www.storeafa.com/">AFA Store <span class="visually-hidden">(sitio externo)</span></a></li>
-      </ul>
+      <div class="afa-header__top">
+        <ul class="afa-utility" aria-label="Enlaces destacados">
+          <li><a class="afa-utility__mundial" href="https://www.afa.com.ar/es/posts/categories/copa-del-mundo-2026"><span aria-hidden="true">★</span> Copa del Mundo 2026</a></li>
+          <li><a href="https://www.twitch.tv/afaestudio">AFA Estudio <span class="visually-hidden">(Twitch, sitio externo)</span></a></li>
+          <li><a href="https://www.storeafa.com/">AFA Store <span class="visually-hidden">(sitio externo)</span></a></li>
+        </ul>
+        <ul class="afa-social" aria-label="Redes sociales">
+          <li><a href="https://x.com/afa"><span aria-hidden="true">X</span><span class="visually-hidden">X (sitio externo)</span></a></li>
+          <li><a href="https://www.instagram.com/afaseleccion/"><span aria-hidden="true">IG</span><span class="visually-hidden">Instagram (sitio externo)</span></a></li>
+          <li><a href="https://www.youtube.com/@AFAOFICIAL"><span aria-hidden="true">YT</span><span class="visually-hidden">YouTube (sitio externo)</span></a></li>
+          <li><a href="https://www.facebook.com/AFASeleccion"><span aria-hidden="true">FB</span><span class="visually-hidden">Facebook (sitio externo)</span></a></li>
+          <li><a href="https://www.tiktok.com/@afaseleccion"><span aria-hidden="true">TT</span><span class="visually-hidden">TikTok (sitio externo)</span></a></li>
+        </ul>
+      </div>
       <button class="afa-menu-btn" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
-        <span class="afa-menu-btn__icon" aria-hidden="true"></span>Menú
+        <span class="afa-menu-btn__icon" aria-hidden="true"></span><span class="visually-hidden">Menú</span>
       </button>
       <div class="afa-menu" id="menu-principal" data-menu>
         <nav aria-label="Principal">
@@ -45,8 +54,8 @@
         </nav>
         <form class="afa-search" data-search-form role="search" aria-label="Buscar en el sitio">
           <label for="site-search" class="visually-hidden">Buscar</label>
-          <input id="site-search" name="q" type="search" placeholder="Buscar…" autocomplete="off">
-          <button type="submit">Buscar</button>
+          <input id="site-search" name="q" type="search" placeholder="Buscar..." autocomplete="off">
+          <button type="submit"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="visually-hidden">Buscar</span></button>
           <p class="status" role="status"></p>
         </form>
       </div>
@@ -56,202 +65,211 @@
   <main id="contenido">
     <h1 class="visually-hidden">Asociación del Fútbol Argentino: inicio</h1>
 
-    <section id="destacados" class="afa-hero" aria-labelledby="destacados-titulo" data-slider>
+    <!-- Destacados: noticia grande a la izquierda y lista de selección a la derecha -->
+    <section id="destacados" class="afa-hero" aria-labelledby="destacados-titulo" data-hero>
       <h2 id="destacados-titulo" class="visually-hidden">Destacados</h2>
-      <div class="afa-hero__slides">
-        <article class="afa-slide" data-slide aria-labelledby="slide-1">
-          <img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=1600&q=70" alt="Estadio techado e iluminado, visto desde la tribuna durante un partido" width="1600" height="900">
+      <div class="afa-hero__stage">
+        <article class="afa-slide" id="slide-1" data-slide>
+          <img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=1400&q=70" alt="Estadio techado e iluminado, visto desde la tribuna durante un partido" width="1400" height="900">
           <div class="afa-slide__text">
             <p class="afa-kicker">Institucional</p>
-            <h3 id="slide-1">Se llevó a cabo la Asamblea General Ordinaria 2026 de la Asociación del Fútbol Argentino</h3>
+            <h3>Se llevó a cabo la Asamblea General Ordinaria 2026 de la Asociación del Fútbol Argentino</h3>
           </div>
         </article>
-        <article class="afa-slide" data-slide aria-labelledby="slide-2" hidden>
-          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&q=70" alt="Estadio de fútbol lleno durante un partido nocturno" width="1600" height="900">
+        <article class="afa-slide" id="slide-2" data-slide hidden>
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1400&q=70" alt="Estadio de fútbol lleno durante un partido nocturno" width="1400" height="900">
           <div class="afa-slide__text">
             <p class="afa-kicker">En el Centenario desde las 17</p>
-            <h3 id="slide-2">Estudiantes de La Plata va por la gloria de América ante Palmeiras, de Brasil</h3>
+            <h3>Estudiantes de La Plata va por la gloria de América ante Palmeiras, de Brasil</h3>
           </div>
         </article>
-        <article class="afa-slide" data-slide aria-labelledby="slide-3" hidden>
-          <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=1600&q=70" alt="Jugador rematando de volea una pelota en el aire en una cancha de césped" width="1600" height="900">
+        <article class="afa-slide" id="slide-3" data-slide hidden>
+          <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=1400&q=70" alt="Jugador rematando de volea una pelota en el aire en una cancha de césped" width="1400" height="900">
           <div class="afa-slide__text">
             <p class="afa-kicker">Una historia de grandes finales</p>
-            <h3 id="slide-3">Estudiantes de La Plata va por su quinta Libertadores, tras sus títulos de 1968, 1969, 1970 y 2009</h3>
+            <h3>Estudiantes de La Plata va por su quinta Libertadores, tras sus títulos de 1968, 1969, 1970 y 2009</h3>
           </div>
         </article>
-        <article class="afa-slide" data-slide aria-labelledby="slide-4" hidden>
-          <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=70" alt="Pie de un jugador apoyado sobre una pelota de fútbol en el césped" width="1600" height="900">
+        <article class="afa-slide" id="slide-4" data-slide hidden>
+          <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1400&q=70" alt="Pie de un jugador apoyado sobre una pelota de fútbol en el césped" width="1400" height="900">
           <div class="afa-slide__text">
             <p class="afa-kicker">Así fue la final de la Copa Libertadores de 1968</p>
-            <h3 id="slide-4">La historia vuelve a cruzar a Estudiantes y Palmeiras</h3>
+            <h3>La historia vuelve a cruzar a Estudiantes y Palmeiras</h3>
           </div>
         </article>
-        <article class="afa-slide" data-slide aria-labelledby="slide-5" hidden>
-          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1600&q=70" alt="Piernas de una persona junto a una pelota de fútbol sobre el césped" width="1600" height="900">
+        <article class="afa-slide" id="slide-5" data-slide hidden>
+          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1400&q=70" alt="Piernas de una persona junto a una pelota de fútbol sobre el césped" width="1400" height="900">
           <div class="afa-slide__text">
             <p class="afa-kicker">Una gran chance para Estudiantes de La Plata, de Argentina</p>
-            <h3 id="slide-5">El campeón de América irá por la Copa Intercontinental de la FIFA</h3>
+            <h3>El campeón de América irá por la Copa Intercontinental de la FIFA</h3>
           </div>
         </article>
       </div>
-      <div class="afa-hero__controls">
-        <button type="button" data-prev><span aria-hidden="true">‹</span> Anterior</button>
-        <ul class="afa-dots" aria-label="Elegir destacado">
-          <li><button type="button" data-dot aria-label="Destacado 1 de 5"></button></li>
-          <li><button type="button" data-dot aria-label="Destacado 2 de 5"></button></li>
-          <li><button type="button" data-dot aria-label="Destacado 3 de 5"></button></li>
-          <li><button type="button" data-dot aria-label="Destacado 4 de 5"></button></li>
-          <li><button type="button" data-dot aria-label="Destacado 5 de 5"></button></li>
-        </ul>
-        <button type="button" data-next>Siguiente <span aria-hidden="true">›</span></button>
-        <p class="visually-hidden" aria-live="polite" data-slide-status></p>
-      </div>
+      <ul class="afa-hero__picker" aria-label="Elegir destacado">
+        <li><button type="button" data-pick aria-controls="slide-1"><span class="afa-hero__pick-text">Asamblea General Ordinaria 2026 de la AFA</span><img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=200&q=60" alt="" width="200" height="200"></button></li>
+        <li><button type="button" data-pick aria-controls="slide-2"><span class="afa-hero__pick-text">Estudiantes va por la gloria de América ante Palmeiras</span><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=200&q=60" alt="" width="200" height="200"></button></li>
+        <li><button type="button" data-pick aria-controls="slide-3"><span class="afa-hero__pick-text">Estudiantes va por su quinta Libertadores</span><img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=200&q=60" alt="" width="200" height="200"></button></li>
+        <li><button type="button" data-pick aria-controls="slide-4"><span class="afa-hero__pick-text">La historia vuelve a cruzar a Estudiantes y Palmeiras</span><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=200&q=60" alt="" width="200" height="200"></button></li>
+        <li><button type="button" data-pick aria-controls="slide-5"><span class="afa-hero__pick-text">El campeón de América irá por la Copa Intercontinental</span><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=200&q=60" alt="" width="200" height="200"></button></li>
+      </ul>
+      <p class="visually-hidden" aria-live="polite" data-slide-status></p>
     </section>
 
-    <p class="afa-campeones">
-      <span class="afa-campeones__label">Campeones del mundo</span>
-      <span class="afa-campeones__years"><span aria-hidden="true">★</span>1978 <span aria-hidden="true">★</span>1986 <span aria-hidden="true">★</span>2022</span>
-    </p>
+    <p class="afa-campeones">Campeones del mundo <span aria-hidden="true">★</span>1978 <span aria-hidden="true">★</span>1986 <span aria-hidden="true">★</span>2022</p>
 
     <aside class="afa-streaming" aria-label="AFA Estudio">
-      <p><strong>AFA Estudio</strong> <span>Streaming</span></p>
-      <p>Seguinos en
-        <a href="https://www.twitch.tv/afaestudio">Twitch <span class="visually-hidden">(sitio externo)</span></a> y
+      <p class="afa-streaming__brand"><span class="afa-streaming__stars" aria-hidden="true">★★★</span>AFA <span>Estudio</span></p>
+      <p class="afa-streaming__word" aria-hidden="true">Streaming</p>
+      <p class="afa-streaming__follow">Seguinos en
+        <a href="https://www.twitch.tv/afaestudio">Twitch <span class="visually-hidden">(sitio externo)</span></a>
         <a href="https://www.youtube.com/@AFAOFICIAL">YouTube <span class="visually-hidden">(sitio externo)</span></a></p>
     </aside>
 
     <section id="noticias" class="afa-section" aria-labelledby="noticias-titulo">
-      <h2 id="noticias-titulo" class="afa-section__title">Noticias</h2>
+      <div class="afa-heading">
+        <span class="afa-heading__big" aria-hidden="true">Noticias</span>
+        <h2 id="noticias-titulo" class="afa-heading__label">Últimas noticias</h2>
+        <a class="afa-heading__more" href="https://www.afa.com.ar/home/home">Ver todas las noticias <span class="visually-hidden">en el sitio oficial de AFA</span></a>
+      </div>
+
       <div class="afa-news-top">
         <article class="afa-news afa-news--featured">
-          <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1000&q=70" alt="Jugador de fútbol a punto de patear la pelota en una cancha de césped" width="1000" height="750">
+          <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1000&q=70" alt="" width="1000" height="800">
           <div class="afa-news__text">
             <p class="afa-kicker">Cuartos de final</p>
             <h3>Vélez recibe a Independiente</h3>
           </div>
         </article>
-        <div class="afa-news-side">
-          <article class="afa-news afa-news--side">
-            <img src="https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?auto=format&fit=crop&w=400&q=70" alt="Jugador a punto de patear una pelota sobre una cancha de tierra" width="400" height="300">
-            <div class="afa-news__text">
-              <p class="afa-kicker">Cuartos de final</p>
-              <h3>En Córdoba, Instituto ante River</h3>
-            </div>
-          </article>
-          <article class="afa-news afa-news--side">
-            <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=400&q=70" alt="Tres pelotas de fútbol sobre el césped de un campo de entrenamiento" width="400" height="300">
-            <div class="afa-news__text">
-              <p class="afa-kicker">Mañana, desde las 20.15 en el Estadio Tricampeones del Mundo de La Plata</p>
-              <h3>Selección Femenina: último entrenamiento previo al encuentro ante Alemania</h3>
-            </div>
-          </article>
-          <article class="afa-news afa-news--side">
-            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=400&q=70" alt="Estadio de fútbol lleno durante un partido nocturno" width="400" height="300">
-            <div class="afa-news__text">
-              <p class="afa-kicker">Atlanta, Colón y Tristán Suárez ya avanzaron a semifinales</p>
-              <h3>Primera Nacional: se enfrentan Deportivo Madryn y Gimnasia y Esgrima (J.)</h3>
-            </div>
-          </article>
-        </div>
+        <article class="afa-news afa-news--card">
+          <img src="https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300">
+          <div class="afa-news__text">
+            <p class="afa-kicker">Cuartos de final</p>
+            <h3>En Córdoba, Instituto ante River</h3>
+          </div>
+        </article>
+        <article class="afa-news afa-news--card">
+          <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300">
+          <div class="afa-news__text">
+            <p class="afa-kicker">Mañana desde las 20.15</p>
+            <h3>Selección Femenina: último entrenamiento previo al encuentro ante Alemania</h3>
+          </div>
+        </article>
+        <article class="afa-news afa-news--card">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300">
+          <div class="afa-news__text">
+            <p class="afa-kicker">Primera Nacional</p>
+            <h3>Se enfrentan Deportivo Madryn y Gimnasia y Esgrima (J.)</h3>
+          </div>
+        </article>
+        <article class="afa-news afa-news--card">
+          <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300">
+          <div class="afa-news__text">
+            <p class="afa-kicker">Federal A</p>
+            <h3>El domingo se juegan las semifinales de vuelta</h3>
+          </div>
+        </article>
       </div>
-      <ul class="afa-news-list">
-        <li><article><p class="afa-kicker">Recordamos a las 71 víctimas del accidente aéreo de 2016</p><h3>A diez años de la tragedia de Chapecoense, el fútbol argentino recuerda a las víctimas</h3></article></li>
-        <li><article><p class="afa-kicker">¡Vamos los pibes!</p><h3>Mundial Sub 17: Argentina se medirá ante México en 16avos de final</h3></article></li>
-        <li><article><p class="afa-kicker">Primera División</p><h3>Fútbol Femenino: Ferro recibe a SAT</h3></article></li>
-        <li><article><p class="afa-kicker">Selección Femenina</p><h3>Conferencia de prensa de Germán Portanova y Aldana Cometti en la previa del encuentro ante Alemania</h3></article></li>
-        <li><article><p class="afa-kicker">Mundial Sub 17</p><h3>Argentina volvió a trabajar en Doha de cara a los 16avos de final</h3></article></li>
-        <li><article><p class="afa-kicker">Cipolletti recibirá a Sarmiento de Santiago del Estero y Olimpo será local ante Douglas Haig</p><h3>El Federal A define a sus finalistas: el domingo se juegan las semifinales de vuelta</h3></article></li>
-        <li><article><p class="afa-kicker">Talleres-River e Independiente-Boca serán los partidos</p><h3>Semifinales del Torneo Clausura de Proyección</h3></article></li>
-        <li><article><p class="afa-kicker">Fútbol playa</p><h3>Arrancan los Playoffs por la Promoción a Primera División</h3></article></li>
-        <li><article><p class="afa-kicker">En la Asamblea General Ordinaria de AFA</p><h3>Reconocimiento al Club Atlético Belgrano por su campeonato del Torneo Regional 1985-86</h3></article></li>
-        <li><article><p class="afa-kicker">Fútbol femenino</p><h3>Acreditaciones de prensa para Argentina - Uruguay</h3></article></li>
-        <li><article><p class="afa-kicker">CONMEBOL</p><h3>Libro de Estudio Táctico de la Copa Mundial de la FIFA 2026</h3></article></li>
-        <li><article><p class="afa-kicker">Resultados y cronograma</p><h3>Toda la información de la Copa Argentina</h3></article></li>
-      </ul>
-      <p class="afa-more"><a class="afa-pill" href="https://www.afa.com.ar/home/home">Ver todas las noticias <span class="visually-hidden">en el sitio oficial de AFA</span></a></p>
+
+      <div class="afa-rail" data-rail>
+        <div class="afa-rail__controls">
+          <button type="button" data-rail-prev aria-label="Noticias anteriores"><span aria-hidden="true">‹</span></button>
+          <button type="button" data-rail-next aria-label="Más noticias"><span aria-hidden="true">›</span></button>
+        </div>
+        <ul class="afa-rail__track afa-news-list" data-rail-track>
+          <li><article class="afa-news afa-news--small"><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300"><div class="afa-news__text"><p class="afa-kicker">A diez años</p><h3>El fútbol argentino recuerda a las víctimas de la tragedia de Chapecoense</h3></div></article></li>
+          <li><article class="afa-news afa-news--small"><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300"><div class="afa-news__text"><p class="afa-kicker">¡Vamos los pibes!</p><h3>Mundial Sub 17: Argentina se medirá ante México en 16avos de final</h3></div></article></li>
+          <li><article class="afa-news afa-news--small"><img src="https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300"><div class="afa-news__text"><p class="afa-kicker">Primera División</p><h3>Fútbol Femenino: Ferro recibe a SAT</h3></div></article></li>
+          <li><article class="afa-news afa-news--small"><img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300"><div class="afa-news__text"><p class="afa-kicker">Selección Femenina</p><h3>Conferencia de prensa en la previa del encuentro ante Alemania</h3></div></article></li>
+          <li><article class="afa-news afa-news--small"><img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300"><div class="afa-news__text"><p class="afa-kicker">Mundial Sub 17</p><h3>Argentina volvió a trabajar en Doha de cara a los 16avos de final</h3></div></article></li>
+          <li><article class="afa-news afa-news--small"><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300"><div class="afa-news__text"><p class="afa-kicker">Proyección</p><h3>Semifinales del Torneo Clausura de Proyección</h3></div></article></li>
+          <li><article class="afa-news afa-news--small"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300"><div class="afa-news__text"><p class="afa-kicker">Fútbol playa</p><h3>Arrancan los Playoffs por la Promoción a Primera División</h3></div></article></li>
+          <li><article class="afa-news afa-news--small"><img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=500&q=70" alt="" width="500" height="300"><div class="afa-news__text"><p class="afa-kicker">Resultados y cronograma</p><h3>Toda la información de la Copa Argentina</h3></div></article></li>
+        </ul>
+      </div>
     </section>
 
-    <section id="canales" class="afa-section afa-canales" aria-labelledby="canales-titulo">
-      <h2 id="canales-titulo" class="afa-section__title">Canales <span class="afa-section__sub">oficiales</span></h2>
-      <ul class="afa-channels">
-        <li><a href="https://www.youtube.com/@AFAOFICIAL">@AFAOFICIAL <span class="visually-hidden">en YouTube</span></a></li>
-        <li><a href="https://www.youtube.com/@AFASeleccion">@AFASeleccion <span class="visually-hidden">en YouTube</span></a></li>
-      </ul>
-      <div class="afa-videos">
-        <div class="video-wrap">
-          <iframe src="https://www.youtube-nocookie.com/embed/nXdkUOVu40Q" title="Video: Análisis 2: Boca vs. River (canal AFA Oficial)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <section id="canales" class="afa-band afa-canales" aria-labelledby="canales-titulo">
+      <div class="afa-band__inner">
+        <div class="afa-heading">
+          <span class="afa-heading__big" aria-hidden="true">Canales</span>
+          <h2 id="canales-titulo" class="afa-heading__label">Canales oficiales</h2>
         </div>
-        <div class="afa-playlist">
-          <h3>Últimos videos del canal</h3>
-          <ol>
-            <li>Análisis 2: Boca vs. River</li>
-            <li>Análisis 1: Boca vs. River</li>
-            <li>Análisis: River vs. Racing</li>
-            <li>Análisis 2: Instituto vs. Deportivo Riestra</li>
-            <li>Análisis: Instituto vs. Deportivo Riestra</li>
-            <li>Análisis: Talleres vs. Independiente</li>
-            <li>Análisis 2: Rosario Central vs. Independiente Rivadavia</li>
-            <li>Análisis: Rosario Central vs. Independiente Rivadavia</li>
+        <div class="afa-channels-bar">
+          <ul class="afa-channels">
+            <li><a href="https://www.youtube.com/@AFAOFICIAL" aria-current="true">@AFAOFICIAL <span class="visually-hidden">en YouTube</span></a></li>
+            <li><a href="https://www.youtube.com/@AFASeleccion">@AFASeleccion <span class="visually-hidden">en YouTube</span></a></li>
+          </ul>
+          <a class="afa-channels-bar__more" href="https://www.youtube.com/@AFAOFICIAL">Ver en YouTube <span class="visually-hidden">(sitio externo)</span></a>
+        </div>
+        <div class="afa-videos">
+          <div class="video-wrap">
+            <iframe src="https://www.youtube-nocookie.com/embed/nXdkUOVu40Q" title="Video: Análisis 2: Boca vs. River (canal AFA Oficial)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <div class="afa-playlist" tabindex="0" role="region" aria-labelledby="playlist-titulo">
+            <h3 id="playlist-titulo" class="visually-hidden">Últimos videos del canal</h3>
+            <ol>
+              <li><span>Análisis 2: Boca vs. River</span><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=160&q=60" alt="" width="160" height="90"></li>
+              <li><span>Análisis 1: Boca vs. River</span><img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=160&q=60" alt="" width="160" height="90"></li>
+              <li><span>Análisis: River vs. Racing</span><img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=160&q=60" alt="" width="160" height="90"></li>
+              <li><span>Análisis 2: Instituto vs. Deportivo Riestra</span><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=160&q=60" alt="" width="160" height="90"></li>
+              <li><span>Análisis: Talleres vs. Independiente</span><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=160&q=60" alt="" width="160" height="90"></li>
+              <li><span>Análisis: Rosario Central vs. Independiente Rivadavia</span><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=160&q=60" alt="" width="160" height="90"></li>
+            </ol>
+          </div>
+          <a class="afa-var" href="https://www.youtube.com/@AFAOFICIAL">
+            <span class="afa-var__badge" aria-hidden="true">VAR</span>
+            <span class="afa-var__text">Escuchá los audios del VAR <span class="visually-hidden">en YouTube (sitio externo)</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="titulos" class="afa-band afa-titulos" aria-labelledby="titulos-titulo">
+      <div class="afa-band__inner">
+        <div class="afa-heading">
+          <span class="afa-heading__big" aria-hidden="true">Títulos</span>
+          <h2 id="titulos-titulo" class="afa-heading__label">De nuestras selecciones</h2>
+        </div>
+        <div class="afa-rail afa-rail--trophies" data-rail>
+          <div class="afa-rail__controls">
+            <button type="button" data-rail-prev aria-label="Títulos más recientes"><span aria-hidden="true">‹</span></button>
+            <button type="button" data-rail-next aria-label="Títulos más antiguos"><span aria-hidden="true">›</span></button>
+          </div>
+          <ol class="afa-rail__track afa-trophies" data-rail-track tabindex="0" aria-label="Títulos de las selecciones, del más reciente al más antiguo">
+            <li class="is-featured"><span class="afa-trophies__year">2024</span><span class="afa-trophies__name">Copa América</span></li>
+            <li><span class="afa-trophies__year">2022</span><span class="afa-trophies__name">Copa del Mundo</span></li>
+            <li><span class="afa-trophies__year">2022</span><span class="afa-trophies__name">Copa de Campeones CONMEBOL-UEFA</span></li>
+            <li><span class="afa-trophies__year">2021</span><span class="afa-trophies__name">Copa América</span></li>
+            <li><span class="afa-trophies__year">2016</span><span class="afa-trophies__name">Copa del Mundo de Fútbol Sala</span></li>
+            <li><span class="afa-trophies__year">2008</span><span class="afa-trophies__name">Oro olímpico, Beijing</span></li>
+            <li><span class="afa-trophies__year">2007</span><span class="afa-trophies__name">Copa del Mundo Sub-20</span></li>
+            <li><span class="afa-trophies__year">2006</span><span class="afa-trophies__name">Copa América Femenina</span></li>
+            <li><span class="afa-trophies__year">2005</span><span class="afa-trophies__name">Copa del Mundo Sub-20</span></li>
+            <li><span class="afa-trophies__year">2004</span><span class="afa-trophies__name">Oro olímpico, Atenas</span></li>
+            <li><span class="afa-trophies__year">1993</span><span class="afa-trophies__name">Copa América</span></li>
+            <li><span class="afa-trophies__year">1991</span><span class="afa-trophies__name">Copa América</span></li>
+            <li><span class="afa-trophies__year">1986</span><span class="afa-trophies__name">Copa del Mundo</span></li>
+            <li><span class="afa-trophies__year">1978</span><span class="afa-trophies__name">Copa del Mundo</span></li>
+            <li><span class="afa-trophies__year">1921</span><span class="afa-trophies__name">Copa América</span></li>
           </ol>
         </div>
       </div>
-      <p class="afa-more"><a class="afa-pill" href="https://www.youtube.com/@AFAOFICIAL">Ver en YouTube <span class="visually-hidden">(sitio externo)</span></a></p>
     </section>
 
-    <section id="titulos" class="afa-section afa-titulos" aria-labelledby="titulos-titulo">
-      <h2 id="titulos-titulo" class="afa-section__title">Títulos <span class="afa-section__sub">de nuestras selecciones</span></h2>
-      <p class="help">Lista desplazable horizontalmente: usá las flechas del teclado o la barra de desplazamiento.</p>
-      <ol class="afa-trophies" tabindex="0" aria-label="Títulos de las selecciones, del más reciente al más antiguo">
-        <li><span class="afa-trophies__year">2024</span> Copa América</li>
-        <li><span class="afa-trophies__year">2022</span> Copa del Mundo</li>
-        <li><span class="afa-trophies__year">2022</span> Copa de Campeones CONMEBOL-UEFA</li>
-        <li><span class="afa-trophies__year">2021</span> Copa América</li>
-        <li><span class="afa-trophies__year">2016</span> Copa del Mundo de Fútbol Sala</li>
-        <li><span class="afa-trophies__year">2008</span> Medalla de oro, Juegos Olímpicos de Beijing</li>
-        <li><span class="afa-trophies__year">2007</span> Copa del Mundo Sub-20</li>
-        <li><span class="afa-trophies__year">2006</span> Copa América Femenina</li>
-        <li><span class="afa-trophies__year">2005</span> Copa del Mundo Sub-20</li>
-        <li><span class="afa-trophies__year">2004</span> Medalla de oro, Juegos Olímpicos de Atenas</li>
-        <li><span class="afa-trophies__year">2003</span> Copa América de Futsal</li>
-        <li><span class="afa-trophies__year">2001</span> Copa del Mundo Sub-20</li>
-        <li><span class="afa-trophies__year">1997</span> Copa del Mundo Sub-20</li>
-        <li><span class="afa-trophies__year">1995</span> Copa del Mundo Sub-20</li>
-        <li><span class="afa-trophies__year">1993</span> Copa Artemio Franchi</li>
-        <li><span class="afa-trophies__year">1993</span> Copa América</li>
-        <li><span class="afa-trophies__year">1992</span> Copa Confederaciones</li>
-        <li><span class="afa-trophies__year">1991</span> Copa América</li>
-        <li><span class="afa-trophies__year">1986</span> Copa del Mundo</li>
-        <li><span class="afa-trophies__year">1979</span> Copa del Mundo Sub-20</li>
-        <li><span class="afa-trophies__year">1978</span> Copa del Mundo</li>
-        <li><span class="afa-trophies__year">1959</span> Copa América</li>
-        <li><span class="afa-trophies__year">1957</span> Copa América</li>
-        <li><span class="afa-trophies__year">1955</span> Copa América</li>
-        <li><span class="afa-trophies__year">1947</span> Copa América</li>
-        <li><span class="afa-trophies__year">1946</span> Copa América</li>
-        <li><span class="afa-trophies__year">1945</span> Copa América</li>
-        <li><span class="afa-trophies__year">1941</span> Copa América</li>
-        <li><span class="afa-trophies__year">1937</span> Copa América</li>
-        <li><span class="afa-trophies__year">1929</span> Copa América</li>
-        <li><span class="afa-trophies__year">1927</span> Copa América</li>
-        <li><span class="afa-trophies__year">1925</span> Copa América</li>
-        <li><span class="afa-trophies__year">1921</span> Copa América</li>
-      </ol>
-    </section>
-
-    <section id="efemerides" class="afa-section afa-efemerides" aria-labelledby="efemerides-titulo">
-      <h2 id="efemerides-titulo" class="afa-section__title">Efemérides</h2>
-      <ul class="afa-efe-list">
-        <li>Se conmemora el Día de la Futbolista</li>
-        <li>Medina Bello, querido delantero de nuestro fútbol, cumple 55 años</li>
-        <li>Argentina festejó en Brasil e inició el camino que lo llevaría hasta la Copa del Mundo</li>
-        <li>9° aniversario de Argentina campeón del Sudamericano de Futsal en Brasil</li>
-        <li>Se cumplen 90 años del nacimiento de Rogelio Domínguez, histórico arquero del fútbol argentino</li>
-        <li>Un grito de campeón en Chile</li>
-        <li>Boca bicampeón del fútbol argentino</li>
-        <li>Un aniversario histórico: a 20 años de Boca campeón de la Copa Intercontinental</li>
-      </ul>
-      <p class="afa-more"><a class="afa-pill" href="https://www.afa.com.ar/es/mas-efemerides">Ver todas las efemérides <span class="visually-hidden">en el sitio oficial de AFA</span></a></p>
+    <section id="efemerides" class="afa-band afa-efemerides" aria-labelledby="efemerides-titulo">
+      <div class="afa-band__inner">
+        <div class="afa-heading">
+          <span class="afa-heading__big" aria-hidden="true">Efemérides</span>
+          <h2 id="efemerides-titulo" class="afa-heading__label">Un día como hoy</h2>
+          <a class="afa-heading__more" href="https://www.afa.com.ar/es/mas-efemerides">Ver todas las efemérides <span class="visually-hidden">en el sitio oficial de AFA</span></a>
+        </div>
+        <ul class="afa-efe-list">
+          <li><img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=500&q=60" alt="" width="500" height="500"><p>Se conmemora el Día de la Futbolista</p></li>
+          <li><img src="https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?auto=format&fit=crop&w=500&q=60" alt="" width="500" height="500"><p>Medina Bello, querido delantero de nuestro fútbol, cumple 55 años</p></li>
+          <li><img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=500&q=60" alt="" width="500" height="500"><p>Argentina festejó en Brasil e inició el camino a la Copa del Mundo</p></li>
+          <li><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=500&q=60" alt="" width="500" height="500"><p>9° aniversario de Argentina campeón del Sudamericano de Futsal</p></li>
+        </ul>
+      </div>
     </section>
   </main>
 
@@ -261,13 +279,23 @@
         <h2 id="sede-titulo">Sede social</h2>
         <address>Mercedes 1366<br>Pilar, Provincia de Buenos Aires</address>
       </section>
+      <div class="afa-footer__ribbon" aria-hidden="true"><span class="afa-footer__band"></span><span class="afa-footer__stars">★<b>★</b>★</span></div>
       <section aria-labelledby="predio-titulo">
         <h2 id="predio-titulo">Predio “Lionel Andrés Messi”</h2>
         <address>Autopista Ricchieri y Enrique Fernández García<br>Ezeiza, Provincia de Buenos Aires<br>
-          Teléfono: <a href="tel:+541144809393">+54 11 4480-9393</a></address>
+          <a href="tel:+541144809393">+54 11 4480-9393</a></address>
       </section>
     </div>
-    <p class="afa-footer__legal">Trabajo práctico del Curso de Accesibilidad Web 2026. Réplica académica de la página de inicio de afa.com.ar (contenido consultado el 28 de noviembre de 2026) con fotos ilustrativas de Unsplash. No es un sitio oficial y no está afiliado a la Asociación del Fútbol Argentino.</p>
+    <div class="afa-footer__bottom">
+      <p class="afa-footer__legal">Trabajo práctico del Curso de Accesibilidad Web 2026. Maqueta académica inspirada en la página de inicio de afa.com.ar, con diseño y código propios y fotos ilustrativas de Unsplash. No es un sitio oficial y no está afiliada a la Asociación del Fútbol Argentino.</p>
+      <ul class="afa-social" aria-label="Redes sociales">
+        <li><a href="https://x.com/afa"><span aria-hidden="true">X</span><span class="visually-hidden">X (sitio externo)</span></a></li>
+        <li><a href="https://www.instagram.com/afaseleccion/"><span aria-hidden="true">IG</span><span class="visually-hidden">Instagram (sitio externo)</span></a></li>
+        <li><a href="https://www.youtube.com/@AFAOFICIAL"><span aria-hidden="true">YT</span><span class="visually-hidden">YouTube (sitio externo)</span></a></li>
+        <li><a href="https://www.facebook.com/AFASeleccion"><span aria-hidden="true">FB</span><span class="visually-hidden">Facebook (sitio externo)</span></a></li>
+        <li><a href="https://www.tiktok.com/@afaseleccion"><span aria-hidden="true">TT</span><span class="visually-hidden">TikTok (sitio externo)</span></a></li>
+      </ul>
+    </div>
   </footer>
 </body>
 </html>
