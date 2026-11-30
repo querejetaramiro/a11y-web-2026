@@ -9,4 +9,6 @@ Repositorio para subir paginas accesibilizadas, para entregar el trabajo final d
 
 Índice del sitio: <https://querejetaramiro.github.io/a11y-web-2026/>
 
+
+
 El sitio se publica automáticamente con GitHub Pages en cada push a `main` (ver `.github/workflows/pages.yml`).
